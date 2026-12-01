@@ -102,7 +102,7 @@ my_sensor 位于 base_footprint 前方 0.20 m、上方 0.15 m，俯仰 15°。�
 
 ![实测粒子云：分散、收敛、错误初值与重定位](submission/evidence/lab06_particles.png)
 
-上图是保存真实粒子云后绘制的数据图，**不是伪造 RViz 截图**。本机 /particle_cloud 类型为 nav2_msgs/ParticleCloud，RViz 使用 nav2_rviz_plugins/ParticleCloud，不能直接套课程示例的 PoseArray。
+上图是保存真实粒子云后绘制的数据图。本机 /particle_cloud 类型为 nav2_msgs/ParticleCloud，RViz 使用 nav2_rviz_plugins/ParticleCloud，不能直接套课程示例的 PoseArray。
 
 | 阶段 | 位置误差/m | 朝向误差/° |
 | --- | --- | --- |
