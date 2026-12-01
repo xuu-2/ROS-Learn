@@ -1,0 +1,16 @@
+$ bash -c printenv ROS_DISTRO; python3 --version; gazebo --version; colcon list
+humble
+Python 3.10.12
+Gazebo multi-robot simulator, version 11.10.2
+Copyright (C) 2012 Open Source Robotics Foundation.
+Released under the Apache 2 License.
+http://gazebosim.org
+
+
+Gazebo multi-robot simulator, version 11.10.2
+Copyright (C) 2012 Open Source Robotics Foundation.
+Released under the Apache 2 License.
+http://gazebosim.org
+
+
+course_ugv	src/course_ugv	(ros.ament_python)

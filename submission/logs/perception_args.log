@@ -1,0 +1,121 @@
+Arguments (pass arguments as '<name>:=<value>'):
+
+    'model':
+        YOLOv8 模型权重，如 yolov8n.pt / yolov8s.pt
+        (default: 'yolov8n.pt')
+
+    'conf':
+        no description given
+        (default: '0.5')
+
+    'image_topic':
+        no description given
+        (default: '/camera/image_raw')
+
+    'world':
+        Specify world file name. Defaults to an empty world.
+        (default: FindPackageShare(pkg='gazebo_ros') + '/worlds/empty.world')
+
+    'version':
+        Set "true" to output version information.
+        (default: 'false')
+
+    'verbose':
+        Set "true" to increase messages written to terminal.
+        (default: 'false')
+
+    'lockstep':
+        Set "true" to respect update rates
+        (default: 'false')
+
+    'help':
+        Set "true" to produce gzserver help message.
+        (default: 'false')
+
+    'initial_sim_time':
+        Specify the initial simulation time (seconds).
+        (default: '')
+
+    'pause':
+        Set "true" to start the server in a paused state.
+        (default: 'false')
+
+    'physics':
+        Specify a physics engine (ode|bullet|dart|simbody).
+        (default: '')
+
+    'play':
+        Play the specified log file.
+        (default: '')
+
+    'record':
+        Set "true" to record state data.
+        (default: 'false')
+
+    'record_encoding':
+        Specify compression encoding format for log data (zlib|bz2|txt).
+        (default: '')
+
+    'record_path':
+        Absolute path in which to store state data.
+        (default: '')
+
+    'record_period':
+        Specify recording period (seconds).
+        (default: '')
+
+    'record_filter':
+        Specify recording filter (supports wildcard and regular expression).
+        (default: '')
+
+    'seed':
+        Start with a given a random number seed.
+        (default: '')
+
+    'iters':
+        Specify number of iterations to simulate.
+        (default: '')
+
+    'minimal_comms':
+        Set "true" to reduce TCP/IP traffic output.
+        (default: 'false')
+
+    'profile':
+        Specify physics preset profile name from the options in the world file.
+        (default: '')
+
+    'extra_gazebo_args':
+        Extra arguments to be passed to Gazebo
+        (default: '')
+
+    'params_file':
+        Path to ROS 2 yaml parameter file
+        (default: '')
+
+    'gdb':
+        Set "true" to run gzserver with gdb
+        (default: 'false')
+
+    'valgrind':
+        Set "true" to run gzserver with valgrind
+        (default: 'false')
+
+    'init':
+        Set "false" not to load "libgazebo_ros_init.so"
+        (default: 'true')
+
+    'factory':
+        Set "false" not to load "libgazebo_ros_factory.so"
+        (default: 'true')
+
+    'force_system':
+        Set "false" not to load "libgazebo_ros_force_system.so"
+        (default: 'true')
+
+    'server_required':
+        Set "true" to shut down launch script when server is terminated
+        (default: 'false')
+
+    'gui_required':
+        Set "true" to shut down launch script when GUI is terminated
+        (default: 'false')

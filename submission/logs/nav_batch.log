@@ -1,0 +1,35 @@
+BEGIN A1
+{"x": -2.0, "y": 0.55, "reached": true, "status": 4, "time_s": 8.0, "path_m": 0.940718994774954}
+{"x": -0.55, "y": 0.55, "reached": true, "status": 4, "time_s": 6.899999999999977, "path_m": 1.2495684949439425}
+{"x": -0.55, "y": -0.55, "reached": true, "status": 4, "time_s": 9.300000000000011, "path_m": 1.0384716572038244}
+{"x": -2.0, "y": -0.5, "reached": true, "status": 4, "time_s": 16.0, "path_m": 1.6158788706758342}
+BEGIN A2
+{"x": -2.0, "y": 0.55, "reached": true, "status": 4, "time_s": 9.0, "path_m": 1.0595647539733772}
+{"x": -0.55, "y": 0.55, "reached": true, "status": 4, "time_s": 8.099999999999966, "path_m": 1.2394101226387144}
+{"x": -0.55, "y": -0.55, "reached": true, "status": 4, "time_s": 11.300000000000011, "path_m": 1.1054073983059767}
+{"x": -2.0, "y": -0.5, "reached": true, "status": 4, "time_s": 18.099999999999966, "path_m": 1.6296904006401876}
+BEGIN A3
+{"x": -2.0, "y": 0.55, "reached": true, "status": 4, "time_s": 9.300000000000011, "path_m": 0.9158210734093399}
+{"x": -0.55, "y": 0.55, "reached": true, "status": 4, "time_s": 7.100000000000023, "path_m": 1.313996883117868}
+{"x": -0.55, "y": -0.55, "reached": true, "status": 4, "time_s": 14.199999999999989, "path_m": 1.0690552310908399}
+{"x": -2.0, "y": -0.5, "reached": true, "status": 4, "time_s": 16.19999999999999, "path_m": 1.6301383418060547}
+BEGIN B1
+{"x": -2.0, "y": 0.55, "reached": true, "status": 4, "time_s": 11.0, "path_m": 1.1600003950536897}
+{"x": -0.55, "y": 0.55, "reached": true, "status": 4, "time_s": 4.699999999999989, "path_m": 1.1516179211452624}
+{"x": -0.55, "y": -0.55, "reached": true, "status": 4, "time_s": 7.699999999999989, "path_m": 1.0728808950574813}
+{"x": -2.0, "y": -0.5, "reached": true, "status": 4, "time_s": 12.5, "path_m": 1.6311630639076349}
+BEGIN B2
+{"x": -2.0, "y": 0.55, "reached": true, "status": 4, "time_s": 9.300000000000011, "path_m": 1.2368349643201424}
+{"x": -0.55, "y": 0.55, "reached": true, "status": 4, "time_s": 5.600000000000023, "path_m": 1.4756675551480014}
+{"x": -0.55, "y": -0.55, "reached": true, "status": 4, "time_s": 9.0, "path_m": 1.1324927847832895}
+{"x": -2.0, "y": -0.5, "reached": true, "status": 4, "time_s": 21.100000000000023, "path_m": 1.7428618324547283}
+BEGIN B3
+{"x": -2.0, "y": 0.55, "reached": true, "status": 4, "time_s": 11.600000000000023, "path_m": 1.2991472442029712}
+{"x": -0.55, "y": 0.55, "reached": true, "status": 4, "time_s": 4.7000000000000455, "path_m": 1.2042285417820853}
+{"x": -0.55, "y": -0.55, "reached": true, "status": 4, "time_s": 8.900000000000091, "path_m": 1.1091578135872484}
+{"x": -2.0, "y": -0.5, "reached": true, "status": 4, "time_s": 18.0, "path_m": 1.5902043405845583}
+BEGIN H1
+{"x": -2.0, "y": 0.55, "reached": true, "status": 4, "time_s": 9.0, "path_m": 1.0321372493846785}
+{"x": -0.55, "y": 0.55, "reached": true, "status": 4, "time_s": 6.5, "path_m": 1.189646872013085}
+{"x": -0.55, "y": -0.55, "reached": true, "status": 4, "time_s": 11.0, "path_m": 1.1343591827700101}
+{"x": -2.0, "y": -0.5, "reached": true, "status": 4, "time_s": 13.799999999999955, "path_m": 1.619334333400954}

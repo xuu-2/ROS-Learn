@@ -1,0 +1,15 @@
+digraph TF { graph [rankdir=LR,bgcolor="white",label="Measured TF: lidar (blue), camera (green), virtual sensor (orange)",labelloc=t]; node [shape=box,style=rounded];
+"base_footprint" -> "my_sensor" [color="darkorange",penwidth=2];
+"odom" -> "base_footprint" [color="steelblue",penwidth=2];
+"base_footprint" -> "base_link" [color="steelblue",penwidth=2];
+"base_link" -> "camera_link" [color="forestgreen",penwidth=2];
+"camera_link" -> "camera_rgb_frame" [color="forestgreen",penwidth=2];
+"camera_rgb_frame" -> "camera_rgb_optical_frame" [color="forestgreen",penwidth=2];
+"base_link" -> "caster_back_left_link" [color="gray",penwidth=2];
+"base_link" -> "caster_back_right_link" [color="gray",penwidth=2];
+"base_link" -> "imu_link" [color="gray",penwidth=2];
+"base_link" -> "base_scan" [color="steelblue",penwidth=2];
+"base_link" -> "wheel_left_link" [color="gray",penwidth=2];
+"base_link" -> "wheel_right_link" [color="gray",penwidth=2];
+"map" -> "odom" [color="steelblue",penwidth=2];
+}

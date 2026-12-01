@@ -1,0 +1,10 @@
+{
+  "header": {
+    "stamp": {
+      "sec": 1294,
+      "nanosec": 242000000
+    },
+    "frame_id": "camera_rgb_optical_frame"
+  },
+  "detections": []
+}

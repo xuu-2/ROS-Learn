@@ -1,0 +1,70 @@
+$ ros2 action send_goal /count example_interfaces/action/Fibonacci {order: 8} --feedback
+Waiting for an action server to become available...
+Sending goal:
+     order: 8
+
+Goal accepted with ID: f6b12dad52bf4c459bdb764db6825799
+
+Feedback:
+    sequence:
+- 0
+- 1
+- 1
+
+Feedback:
+    sequence:
+- 0
+- 1
+- 1
+- 2
+
+Feedback:
+    sequence:
+- 0
+- 1
+- 1
+- 2
+- 3
+
+Feedback:
+    sequence:
+- 0
+- 1
+- 1
+- 2
+- 3
+- 5
+
+Feedback:
+    sequence:
+- 0
+- 1
+- 1
+- 2
+- 3
+- 5
+- 8
+
+Feedback:
+    sequence:
+- 0
+- 1
+- 1
+- 2
+- 3
+- 5
+- 8
+- 13
+
+Result:
+    sequence:
+- 0
+- 1
+- 1
+- 2
+- 3
+- 5
+- 8
+- 13
+
+Goal finished with status: SUCCEEDED

@@ -1,0 +1,33 @@
+[INFO] [1796096490.855327040] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096491.854948731] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096492.859577329] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096493.409777700] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096493.856164227] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096494.860489467] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096495.860637590] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096496.859971059] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096497.855370368] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096498.855060970] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096499.857791072] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096500.857145436] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096501.856550184] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096502.860356618] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096503.866443018] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096504.856896850] [add_two_ints_server]: Incoming request
+a: 3 b: 4
+[INFO] [1796096505.135957900] [rclcpp]: signal_handler(SIGINT/SIGTERM)

@@ -1,0 +1,3 @@
+$ ros2 topic echo /greet std_msgs/msg/String --once
+data: hello from lab02
+---

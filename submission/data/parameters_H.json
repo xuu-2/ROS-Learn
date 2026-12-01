@@ -1,0 +1,11 @@
+{
+  "FollowPath.max_vel_x": 0.2,
+  "FollowPath.max_speed_xy": 0.3,
+  "velocity_smoother.max_velocity": [
+    0.4,
+    0,
+    1.0
+  ],
+  "max_particles": 5000,
+  "min_particles": 500
+}

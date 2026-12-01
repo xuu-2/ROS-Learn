@@ -1,0 +1,31 @@
+[INFO] [1796096490.878639821] [greeter]: published /greet
+[INFO] [1796096491.856055852] [greeter]: published /greet
+[INFO] [1796096492.858197016] [greeter]: published /greet
+[INFO] [1796096493.855565029] [greeter]: published /greet
+[INFO] [1796096494.858670797] [greeter]: published /greet
+[INFO] [1796096495.857360361] [greeter]: published /greet
+[INFO] [1796096496.854831890] [greeter]: published /greet
+[INFO] [1796096497.854541388] [greeter]: published /greet
+[INFO] [1796096498.854610328] [greeter]: published /greet
+[INFO] [1796096499.855969434] [greeter]: published /greet
+[INFO] [1796096500.854824194] [greeter]: published /greet
+[INFO] [1796096501.854823976] [greeter]: published /greet
+[INFO] [1796096502.859902255] [greeter]: published /greet
+[INFO] [1796096503.860835823] [greeter]: published /greet
+[INFO] [1796096504.854499989] [greeter]: published /greet
+Traceback (most recent call last):
+  File "/home/kiki/ai-unmanned-systems-course/tools/labs/hello_ros.py", line 22, in <module>
+    main()
+  File "/home/kiki/ai-unmanned-systems-course/tools/labs/hello_ros.py", line 18, in main
+    rclpy.spin(Greeter())
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+    executor.spin_once()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 677, in _wait_for_ready_callbacks
+    wait_set.wait(timeout_nsec)
+KeyboardInterrupt

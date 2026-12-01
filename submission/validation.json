@@ -1,0 +1,97 @@
+[
+  {
+    "check": "A1: four genuine completed goals",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "A2: four genuine completed goals",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "A3: four genuine completed goals",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "B1: four genuine completed goals",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "B2: four genuine completed goals",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "B3: four genuine completed goals",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "AMCL A: independent truth and recomputed errors",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "AMCL H: independent truth and recomputed errors",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "Wheel odometry: three rounds",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "lab10_yolov8n_0.3: actual detection outputs",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "lab10_yolov8n_0.5: actual detection outputs",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "lab10_yolov8n_0.7: actual detection outputs",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "lab10_yolov8s_0.5: actual detection outputs",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "Python syntax",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "Local Markdown links",
+    "passed": true,
+    "details": "[]"
+  },
+  {
+    "check": "Portable map metadata",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "Service result",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "Full action result",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "Real calibration honestly pending",
+    "passed": true,
+    "details": ""
+  }
+]

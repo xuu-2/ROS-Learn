@@ -1,0 +1,15 @@
+Collecting numpy==1.26.4
+  Using cached numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.2 MB)
+Collecting opencv-python==4.10.0.84
+  Downloading opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (62.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.5/62.5 MB 2.9 MB/s eta 0:00:00
+Installing collected packages: numpy, opencv-python
+  Attempting uninstall: numpy
+    Found existing installation: numpy 2.2.6
+    Not uninstalling numpy at /home/kiki/.local/lib/python3.10/site-packages, outside environment /home/kiki/ai-unmanned-systems-course/.venv
+    Can't uninstall 'numpy'. No files were found to uninstall.
+  Attempting uninstall: opencv-python
+    Found existing installation: opencv-python 5.0.0.93
+    Not uninstalling opencv-python at /home/kiki/.local/lib/python3.10/site-packages, outside environment /home/kiki/ai-unmanned-systems-course/.venv
+    Can't uninstall 'opencv-python'. No files were found to uninstall.
+Successfully installed numpy-1.26.4 opencv-python-4.10.0.84

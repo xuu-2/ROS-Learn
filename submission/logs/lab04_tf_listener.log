@@ -1,0 +1,27 @@
+[INFO] [1796096375.390340877] [tf_watcher]: my_sensor in odom x=-1.7933 y=-0.0821 z=0.1567
+[INFO] [1796096376.365814604] [tf_watcher]: my_sensor in odom x=-1.8171 y=0.0129 z=0.1567
+[INFO] [1796096377.365436317] [tf_watcher]: my_sensor in odom x=-1.8171 y=0.0129 z=0.1567
+[INFO] [1796096378.366494527] [tf_watcher]: my_sensor in odom x=-2.3846 y=0.5555 z=0.1566
+[INFO] [1796096379.368340154] [tf_watcher]: my_sensor in odom x=-2.3561 y=0.6478 z=0.1567
+[INFO] [1796096380.373358585] [tf_watcher]: my_sensor in odom x=-2.2170 y=0.6799 z=0.1567
+[INFO] [1796096381.365873346] [tf_watcher]: my_sensor in odom x=-2.1185 y=0.6546 z=0.1566
+[INFO] [1796096382.366375659] [tf_watcher]: my_sensor in odom x=-2.0738 y=0.6019 z=0.1567
+[INFO] [1796096383.366589464] [tf_watcher]: my_sensor in odom x=-2.0558 y=0.5619 z=0.1567
+[INFO] [1796096384.365973702] [tf_watcher]: my_sensor in odom x=-2.0514 y=0.5463 z=0.1567
+[INFO] [1796096385.367045956] [tf_watcher]: my_sensor in odom x=-2.0514 y=0.5463 z=0.1567
+[INFO] [1796096386.365363572] [tf_watcher]: my_sensor in odom x=-2.0514 y=0.5463 z=0.1567
+[INFO] [1796096387.366375748] [tf_watcher]: my_sensor in odom x=-1.5101 y=0.5519 z=0.1567
+[INFO] [1796096388.365868098] [tf_watcher]: my_sensor in odom x=-1.2324 y=0.5358 z=0.1567
+[INFO] [1796096389.365428409] [tf_watcher]: my_sensor in odom x=-0.9422 y=0.5428 z=0.1567
+[INFO] [1796096390.365378660] [tf_watcher]: my_sensor in odom x=-0.6755 y=0.5494 z=0.1566
+[INFO] [1796096391.368954307] [tf_watcher]: my_sensor in odom x=-0.5626 y=0.5539 z=0.1567
+Traceback (most recent call last):
+  File "/home/kiki/ai-unmanned-systems-course/tools/labs/tf_listener.py", line 17, in <module>
+    n.destroy_node();rclpy.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+    _shutdown(context=context)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+    return context.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+    self.__context.shutdown()
+rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
