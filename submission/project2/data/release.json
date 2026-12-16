@@ -1,0 +1,236 @@
+[
+  {
+    "repeat": 1,
+    "expected": "bottle",
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "stamp": 72.8,
+    "instruction": "请前往那个饮料瓶。",
+    "target_class": "bottle",
+    "success": true,
+    "reason": "yolo_confirmed_aligned_and_near",
+    "end_to_end_wall_s": 40.194765158001246,
+    "source": "local Qwen + actual Gazebo camera YOLO",
+    "coordinate_kind": "robot AMCL position",
+    "robot_x": 0.18296578806332214,
+    "robot_y": 1.9269898814632171,
+    "truth_x": 0.2970039256807255,
+    "truth_y": 1.9015284350538013,
+    "distance_to_target_m": 1.7060198276313596,
+    "stop_drift_m": 3.255678184140221e-05,
+    "actual_detections": [
+      {
+        "class": "bottle",
+        "confidence": 0.5194763541221619
+      }
+    ],
+    "verified_success": true
+  },
+  {
+    "repeat": 1,
+    "expected": "chair",
+    "request_id": "97acd73257704485bbd560721b34d5d7",
+    "stamp": 108.4,
+    "instruction": "请开到座椅前面。",
+    "target_class": "chair",
+    "success": true,
+    "reason": "yolo_confirmed_aligned_and_near",
+    "end_to_end_wall_s": 28.84028457000022,
+    "source": "local Qwen + actual Gazebo camera YOLO",
+    "coordinate_kind": "robot AMCL position",
+    "robot_x": 0.27735307834989775,
+    "robot_y": -0.009404512247886217,
+    "truth_x": 0.42693958123213926,
+    "truth_y": 0.040332453444665343,
+    "distance_to_target_m": 1.57357738541674,
+    "stop_drift_m": 3.21228635426676e-05,
+    "actual_detections": [
+      {
+        "class": "chair",
+        "confidence": 0.7924458980560303
+      }
+    ],
+    "verified_success": true
+  },
+  {
+    "repeat": 1,
+    "expected": "person",
+    "request_id": "736652a54c5d4f14836e1ac1e442492e",
+    "stamp": 135.3,
+    "instruction": "请到工作人员身边。",
+    "target_class": "person",
+    "success": true,
+    "reason": "yolo_confirmed_aligned_and_near",
+    "end_to_end_wall_s": 19.829556627002603,
+    "source": "local Qwen + actual Gazebo camera YOLO",
+    "coordinate_kind": "robot AMCL position",
+    "robot_x": 0.17646781273866177,
+    "robot_y": -1.5248766131540592,
+    "truth_x": 0.1760366641594515,
+    "truth_y": -1.5227422220253235,
+    "distance_to_target_m": 1.8449157503631533,
+    "stop_drift_m": 3.109373219642914e-05,
+    "actual_detections": [
+      {
+        "class": "person",
+        "confidence": 0.9355078339576721
+      }
+    ],
+    "verified_success": true
+  },
+  {
+    "repeat": 2,
+    "expected": "bottle",
+    "request_id": "ca50218235a34490aa16256d0d2eba89",
+    "stamp": 176.6,
+    "instruction": "请前往那个饮料瓶。",
+    "target_class": "bottle",
+    "success": true,
+    "reason": "yolo_confirmed_aligned_and_near",
+    "end_to_end_wall_s": 33.80260226500104,
+    "source": "local Qwen + actual Gazebo camera YOLO",
+    "coordinate_kind": "robot AMCL position",
+    "robot_x": 0.2758518425860149,
+    "robot_y": 1.824972706485065,
+    "truth_x": 0.296687172897225,
+    "truth_y": 1.848045711868726,
+    "distance_to_target_m": 1.703990310242937,
+    "stop_drift_m": 3.338097345268776e-05,
+    "actual_detections": [
+      {
+        "class": "bottle",
+        "confidence": 0.5811190009117126
+      }
+    ],
+    "verified_success": true
+  },
+  {
+    "repeat": 2,
+    "expected": "chair",
+    "request_id": "f8e8cffc3674474799350d99dce2aebe",
+    "stamp": 223.2,
+    "instruction": "请开到座椅前面。",
+    "target_class": "chair",
+    "success": true,
+    "reason": "yolo_confirmed_aligned_and_near",
+    "end_to_end_wall_s": 39.30462714899841,
+    "source": "local Qwen + actual Gazebo camera YOLO",
+    "coordinate_kind": "robot AMCL position",
+    "robot_x": 0.456540448200816,
+    "robot_y": 0.44026995185249773,
+    "truth_x": 0.5199066179045212,
+    "truth_y": 0.40523340686790177,
+    "distance_to_target_m": 1.534565258881029,
+    "stop_drift_m": 3.491884740889341e-05,
+    "actual_detections": [
+      {
+        "class": "chair",
+        "confidence": 0.7282284498214722
+      }
+    ],
+    "verified_success": true
+  },
+  {
+    "repeat": 2,
+    "expected": "person",
+    "request_id": "8cd5b16540434a21a5659b8f5127633d",
+    "stamp": 250.2,
+    "instruction": "请到工作人员身边。",
+    "target_class": "person",
+    "success": true,
+    "reason": "yolo_confirmed_aligned_and_near",
+    "end_to_end_wall_s": 19.345231230003264,
+    "source": "local Qwen + actual Gazebo camera YOLO",
+    "coordinate_kind": "robot AMCL position",
+    "robot_x": 0.1816626901035898,
+    "robot_y": -1.5181462103192875,
+    "truth_x": 0.17737291966496338,
+    "truth_y": -1.5225661440763294,
+    "distance_to_target_m": 1.8436211699758973,
+    "stop_drift_m": 3.0313015048137035e-05,
+    "actual_detections": [
+      {
+        "class": "person",
+        "confidence": 0.9518489837646484
+      }
+    ],
+    "verified_success": true
+  },
+  {
+    "repeat": 3,
+    "expected": "bottle",
+    "request_id": "40cdee24aa5944f7b305779ae622a49a",
+    "stamp": 291.3,
+    "instruction": "请前往那个饮料瓶。",
+    "target_class": "bottle",
+    "success": true,
+    "reason": "yolo_confirmed_aligned_and_near",
+    "end_to_end_wall_s": 33.77688871400096,
+    "source": "local Qwen + actual Gazebo camera YOLO",
+    "coordinate_kind": "robot AMCL position",
+    "robot_x": 0.22638478178600108,
+    "robot_y": 1.87963984911742,
+    "truth_x": 0.309863307422977,
+    "truth_y": 1.897473838635804,
+    "distance_to_target_m": 1.692945122800381,
+    "stop_drift_m": 3.2681117207159954e-05,
+    "actual_detections": [
+      {
+        "class": "bottle",
+        "confidence": 0.539415180683136
+      }
+    ],
+    "verified_success": true
+  },
+  {
+    "repeat": 3,
+    "expected": "chair",
+    "request_id": "99b269b594514c83a06cb00618cc07a7",
+    "stamp": 334.8,
+    "instruction": "请开到座椅前面。",
+    "target_class": "chair",
+    "success": true,
+    "reason": "yolo_confirmed_aligned_and_near",
+    "end_to_end_wall_s": 36.415158976000384,
+    "source": "local Qwen + actual Gazebo camera YOLO",
+    "coordinate_kind": "robot AMCL position",
+    "robot_x": 0.5616670203299293,
+    "robot_y": 0.11462220265487955,
+    "truth_x": 0.6109948920019918,
+    "truth_y": 0.10590000145679754,
+    "distance_to_target_m": 1.393036252347048,
+    "stop_drift_m": 2.996336505305026e-05,
+    "actual_detections": [
+      {
+        "class": "chair",
+        "confidence": 0.6265263557434082
+      }
+    ],
+    "verified_success": true
+  },
+  {
+    "repeat": 3,
+    "expected": "person",
+    "request_id": "cabb0792024b4958a9368e7ce2116beb",
+    "stamp": 360.2,
+    "instruction": "请到工作人员身边。",
+    "target_class": "person",
+    "success": true,
+    "reason": "yolo_confirmed_aligned_and_near",
+    "end_to_end_wall_s": 18.561432966998836,
+    "source": "local Qwen + actual Gazebo camera YOLO",
+    "coordinate_kind": "robot AMCL position",
+    "robot_x": 0.09255645971818321,
+    "robot_y": -1.5364189635788046,
+    "truth_x": 0.2940167902113463,
+    "truth_y": -1.513275988724346,
+    "distance_to_target_m": 1.7299102204226666,
+    "stop_drift_m": 3.303078375849229e-05,
+    "actual_detections": [
+      {
+        "class": "person",
+        "confidence": 0.9371062517166138
+      }
+    ],
+    "verified_success": true
+  }
+]

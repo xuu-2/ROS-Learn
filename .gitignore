@@ -22,3 +22,7 @@ submission/evidence/navigation_frames/
 submission/data/real_camera/
 submission/evidence/real_camera/
 submission/logs/real_camera_*.log
+
+.semantic_venv/
+.semantic_models/
+submission/project2/evidence/*_raw.avi

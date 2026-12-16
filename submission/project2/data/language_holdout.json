@@ -1,0 +1,167 @@
+[
+  {
+    "instruction": "请前往那个饮料瓶。",
+    "expected": "bottle",
+    "request_id": "eval-holdout-0",
+    "target_class": "bottle",
+    "raw_model_output": "bottle",
+    "inference_wall_s": 11.077001318997645,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": true
+  },
+  {
+    "instruction": "导航到瓶子旁边。",
+    "expected": "bottle",
+    "request_id": "eval-holdout-1",
+    "target_class": "bottle",
+    "raw_model_output": "bottle",
+    "inference_wall_s": 2.741575370000646,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": true
+  },
+  {
+    "instruction": "去找水瓶。",
+    "expected": "bottle",
+    "request_id": "eval-holdout-2",
+    "target_class": "bottle",
+    "raw_model_output": "bottle",
+    "inference_wall_s": 2.291977439999755,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": true
+  },
+  {
+    "instruction": "请开到座椅前面。",
+    "expected": "chair",
+    "request_id": "eval-holdout-3",
+    "target_class": "chair",
+    "raw_model_output": "chair",
+    "inference_wall_s": 2.1177555130016117,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": true
+  },
+  {
+    "instruction": "到椅子旁停下。",
+    "expected": "chair",
+    "request_id": "eval-holdout-4",
+    "target_class": "chair",
+    "raw_model_output": "chair",
+    "inference_wall_s": 1.5901416749984492,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": true
+  },
+  {
+    "instruction": "我想去那把椅子那里。",
+    "expected": "chair",
+    "request_id": "eval-holdout-5",
+    "target_class": "chair",
+    "raw_model_output": "chair",
+    "inference_wall_s": 1.6710465460018895,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": true
+  },
+  {
+    "instruction": "请到工作人员身边。",
+    "expected": "person",
+    "request_id": "eval-holdout-6",
+    "target_class": "person",
+    "raw_model_output": "person",
+    "inference_wall_s": 1.8031869680016825,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": true
+  },
+  {
+    "instruction": "靠近前面的人。",
+    "expected": "person",
+    "request_id": "eval-holdout-7",
+    "target_class": "person",
+    "raw_model_output": "person",
+    "inference_wall_s": 1.7192408609989798,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": true
+  },
+  {
+    "instruction": "去找那个人。",
+    "expected": "person",
+    "request_id": "eval-holdout-8",
+    "target_class": "person",
+    "raw_model_output": "person",
+    "inference_wall_s": 1.824477450001723,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": true
+  },
+  {
+    "instruction": "去找冰箱。",
+    "expected": "unknown",
+    "request_id": "eval-holdout-9",
+    "target_class": "unknown",
+    "raw_model_output": "unknown",
+    "inference_wall_s": 1.982780605998414,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": true
+  },
+  {
+    "instruction": "到那边去。",
+    "expected": "ambiguous",
+    "request_id": "eval-holdout-10",
+    "target_class": "ambiguous",
+    "raw_model_output": "ambiguous",
+    "inference_wall_s": 1.9261795860002167,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": true
+  },
+  {
+    "instruction": "不要去椅子，去瓶子。",
+    "expected": "bottle",
+    "request_id": "eval-holdout-11",
+    "target_class": "bottle",
+    "raw_model_output": "bottle",
+    "inference_wall_s": 1.6992579889993067,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": true
+  },
+  {
+    "instruction": "先看瓶子，最后到人旁边。",
+    "expected": "person",
+    "request_id": "eval-holdout-12",
+    "target_class": "invalid_output",
+    "raw_model_output": "bottle person",
+    "inference_wall_s": 1.9780210949975299,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": false
+  },
+  {
+    "instruction": "去苹果那里。",
+    "expected": "unknown",
+    "request_id": "eval-holdout-13",
+    "target_class": "person",
+    "raw_model_output": "person",
+    "inference_wall_s": 1.7656660620014009,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": false
+  },
+  {
+    "instruction": "去瓶子还是椅子？",
+    "expected": "ambiguous",
+    "request_id": "eval-holdout-14",
+    "target_class": "invalid_output",
+    "raw_model_output": "bottle or chair",
+    "inference_wall_s": 3.5782703570002923,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "input_kind": "text instruction; YOLO is used independently for visual confirmation",
+    "correct": false
+  }
+]

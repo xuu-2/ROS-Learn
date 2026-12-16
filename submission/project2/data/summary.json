@@ -1,0 +1,17 @@
+{
+  "language_correct": 12,
+  "language_total": 15,
+  "language_accuracy": 0.8,
+  "navigation_correct": 9,
+  "navigation_total": 9,
+  "navigation_accuracy": 1.0,
+  "end_to_end_mean_s": 30.007838628445217,
+  "end_to_end_p95_s": 39.83870995440011,
+  "mean_llm_inference_s": 2.6511052557999695,
+  "pilot_correct": 1,
+  "pilot_total": 3,
+  "guard_checks_passed": 3,
+  "guard_checks_total": 3,
+  "date": "2026-12-16",
+  "protocol": "development benchmark; fixed scene, known positions, same three navigation utterances x3; not an independent unseen-scene benchmark"
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "case": "unsupported_instruction",
+    "real_model": true,
+    "passed": true,
+    "drift_m": 5.878278913425021e-05,
+    "events": [
+      {
+        "stamp": 392.8,
+        "request_id": "af6ed4dffd34436997a10dbdecf597a0",
+        "state": "UNDERSTANDING",
+        "event": "command_received",
+        "instruction": "去找冰箱。",
+        "visible_objects": [
+          "person"
+        ]
+      },
+      {
+        "stamp": 394.6,
+        "request_id": "af6ed4dffd34436997a10dbdecf597a0",
+        "state": "UNDERSTANDING",
+        "event": "language_resolved",
+        "intent": {
+          "request_id": "af6ed4dffd34436997a10dbdecf597a0",
+          "target_class": "unknown",
+          "raw_model_output": "unknown",
+          "inference_wall_s": 1.9761607039981754,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "input_kind": "text instruction; YOLO is used independently for visual confirmation"
+        }
+      },
+      {
+        "stamp": 394.6,
+        "request_id": "af6ed4dffd34436997a10dbdecf597a0",
+        "state": "FAILED",
+        "event": "task_finished",
+        "report": {
+          "request_id": "af6ed4dffd34436997a10dbdecf597a0",
+          "stamp": 394.6,
+          "instruction": "去找冰箱。",
+          "target_class": "unknown",
+          "success": false,
+          "reason": "unsupported_or_ambiguous_intent",
+          "end_to_end_wall_s": 1.999344571002439,
+          "source": "local Qwen + actual Gazebo camera YOLO",
+          "coordinate_kind": "robot AMCL position",
+          "robot_x": 0.09255645971818321,
+          "robot_y": -1.5364189635788046
+        }
+      }
+    ]
+  },
+  {
+    "case": "unmatched_intent_packet",
+    "protocol_injection": true,
+    "passed": true,
+    "events": [
+      {
+        "stamp": 394.6,
+        "request_id": "af6ed4dffd34436997a10dbdecf597a0",
+        "state": "FAILED",
+        "event": "late_or_unmatched_intent_ignored"
+      }
+    ]
+  },
+  {
+    "case": "busy_rejected_and_stop_during_navigation",
+    "passed": true,
+    "settled_one_second_drift_m": 3.259255033916201e-05,
+    "events": [
+      {
+        "stamp": 395.6,
+        "request_id": "958b655cbc97477c98673785331ca88a",
+        "state": "UNDERSTANDING",
+        "event": "command_received",
+        "instruction": "请前往那个饮料瓶。",
+        "visible_objects": [
+          "person"
+        ]
+      },
+      {
+        "stamp": 398.0,
+        "request_id": "958b655cbc97477c98673785331ca88a",
+        "state": "UNDERSTANDING",
+        "event": "language_resolved",
+        "intent": {
+          "request_id": "958b655cbc97477c98673785331ca88a",
+          "target_class": "bottle",
+          "raw_model_output": "bottle",
+          "inference_wall_s": 2.449880429001496,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "input_kind": "text instruction; YOLO is used independently for visual confirmation"
+        }
+      },
+      {
+        "stamp": 398.1,
+        "request_id": "958b655cbc97477c98673785331ca88a",
+        "state": "NAVIGATING",
+        "event": "nav_goal_sent",
+        "target": [
+          0.4,
+          2.0,
+          0.0
+        ]
+      },
+      {
+        "stamp": 398.1,
+        "request_id": "958b655cbc97477c98673785331ca88a",
+        "state": "NAVIGATING",
+        "event": "command_rejected_busy",
+        "text": "请开到座椅前面。"
+      },
+      {
+        "stamp": 398.4,
+        "request_id": "958b655cbc97477c98673785331ca88a",
+        "state": "FAILED",
+        "event": "task_finished",
+        "report": {
+          "request_id": "958b655cbc97477c98673785331ca88a",
+          "stamp": 398.4,
+          "instruction": "请前往那个饮料瓶。",
+          "target_class": "bottle",
+          "success": false,
+          "reason": "user_cancelled",
+          "end_to_end_wall_s": 2.9689922309989925,
+          "source": "local Qwen + actual Gazebo camera YOLO",
+          "coordinate_kind": "robot AMCL position",
+          "robot_x": 0.09255645971818321,
+          "robot_y": -1.5364189635788046
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "class": "bottle",
+    "coco_category_index": 39,
+    "source_coco_file": "000000000283.jpg",
+    "original_yolo_normalized_bbox": [
+      0.243879,
+      0.310086,
+      0.192523,
+      0.487109
+    ],
+    "crop_context_padding_ratio": 0.2,
+    "yolo_crop_check_confidence": 0.9010888934135437,
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+    "representation": "photo landmark board; not claimed to be a lifelike 3D object",
+    "texture_sha256": "2f9722d3ffc72d0fcde8d3c4b6349ea762344d2680da5c9ea8170863dfb1d9b6",
+    "border_px": 20
+  },
+  {
+    "class": "chair",
+    "coco_category_index": 56,
+    "source_coco_file": "000000000164.jpg",
+    "original_yolo_normalized_bbox": [
+      0.36675,
+      0.926208,
+      0.2365,
+      0.147583
+    ],
+    "crop_context_padding_ratio": 0.4,
+    "yolo_crop_check_confidence": 0.5812534093856812,
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+    "representation": "photo landmark board; not claimed to be a lifelike 3D object",
+    "selection_note": "refined on resized 420x230 crop after actual rendering failure",
+    "texture_sha256": "9a456cb5b87099f3c254e45ecef2d0750fba6926d307ca63ae0d6dcc51a3a0d8",
+    "border_px": 0
+  },
+  {
+    "class": "person",
+    "coco_category_index": 0,
+    "source_coco_file": "000000000459.jpg",
+    "original_yolo_normalized_bbox": [
+      0.498915,
+      0.560672,
+      0.997829,
+      0.856188
+    ],
+    "crop_context_padding_ratio": 0.2,
+    "yolo_crop_check_confidence": 0.95076584815979,
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+    "representation": "photo landmark board; not claimed to be a lifelike 3D object",
+    "texture_sha256": "628d2abbe2e3e30940612bfb682ec697cbed3ded55945534605d4023e3f736a7",
+    "border_px": 20
+  }
+]

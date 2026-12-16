@@ -1,0 +1,141 @@
+[
+  {
+    "check": "nine_trials_three_per_class",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "success_supported_by_actual_nav2_results",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "independent_truth_and_stop_bounds",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "requested_class_really_detected",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "summary_recomputed",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "language_score_includes_all_failures",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "live_guard_checks",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "syntax:src/course_ugv/course_ugv/semantic_detector.py",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "syntax:src/course_ugv/course_ugv/semantic_navigator.py",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "syntax:src/course_ugv/course_ugv/semantic_console.py",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "syntax:src/course_ugv/course_ugv/semantic_language.py",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "syntax:tools/labs/prepare_semantic_scene.py",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "syntax:tools/labs/download_semantic_model.py",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "syntax:tools/labs/check_semantic_rendering.py",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "syntax:tools/labs/evaluate_semantic_language.py",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "syntax:tools/labs/validate_semantic_submission.py",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "syntax:tools/labs/make_semantic_report.py",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "syntax:tools/labs/restore_semantic_textures.py",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "syntax:tools/labs/evaluate_semantic_navigation.py",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "syntax:tools/labs/verify_semantic_guards.py",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "documentation_links",
+    "passed": true,
+    "detail": []
+  },
+  {
+    "check": "colcon_build",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "launch_description_loads",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "qt_console_live_image",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "playable_video_3_to_5_minutes",
+    "passed": true,
+    "detail": {
+      "duration_s": 225.6,
+      "frames": 1128.0,
+      "fps": 5.0
+    }
+  },
+  {
+    "check": "pinned_qwen_weight_sha256",
+    "passed": true,
+    "detail": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+  },
+  {
+    "check": "no_large_or_private_runtime_in_upload",
+    "passed": true,
+    "detail": ""
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "source": "continuous live ROS monitor capture release_raw.avi",
+  "source_duration_s": 225.6,
+  "export_duration_s": 225.6,
+  "audio": false,
+  "note": "all periodic samples; playback may be faster than wall time; no fabricated navigation frames",
+  "playback_fps": 5,
+  "speed": "variable sampling; wall time comes only from telemetry"
+}

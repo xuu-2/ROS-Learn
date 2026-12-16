@@ -1,0 +1,42 @@
+material Semantic/bottle
+{
+ technique
+ {
+  pass
+  {
+   lighting off
+   texture_unit
+   {
+    texture bottle.jpg
+   }
+  }
+ }
+}
+material Semantic/chair
+{
+ technique
+ {
+  pass
+  {
+   lighting off
+   texture_unit
+   {
+    texture chair.jpg
+   }
+  }
+ }
+}
+material Semantic/person
+{
+ technique
+ {
+  pass
+  {
+   lighting off
+   texture_unit
+   {
+    texture person.jpg
+   }
+  }
+ }
+}

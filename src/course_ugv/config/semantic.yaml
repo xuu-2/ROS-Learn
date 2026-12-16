@@ -1,0 +1,21 @@
+/**:
+  ros__parameters:
+    use_sim_time: true
+    stations_json: '{"bottle": {"landmark": [2.0, 1.8], "approach": [0.4, 2.0, 0.0],
+      "representation": "COCO object photograph on a textured 3D landmark board"},
+      "chair": {"landmark": [2.0, 0.0], "approach": [0.4, 0.2, 0.0], "representation":
+      "COCO object photograph on a textured 3D landmark board"}, "person": {"landmark":
+      [2.0, -1.8], "approach": [0.4, -1.6, 0.0], "representation": "COCO object photograph
+      on a textured 3D landmark board"}}'
+    understanding_timeout: 60.0
+    navigation_timeout: 90.0
+    visual_timeout: 30.0
+    detection_max_age: 1.0
+    stop_area_ratio: 0.12
+    stop_distance: 0.85
+    align_tolerance: 0.1
+    servo_speed: 0.06
+    angular_gain: 0.7
+    conf: 0.23
+    max_rate_hz: 4.0
+    torch_threads: 2

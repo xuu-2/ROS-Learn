@@ -1,0 +1,939 @@
+[
+  {
+    "stamp": 34.1,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "UNDERSTANDING",
+    "event": "command_received",
+    "instruction": "请前往那个饮料瓶。",
+    "visible_objects": [
+      "person"
+    ]
+  },
+  {
+    "stamp": 38.8,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "UNDERSTANDING",
+    "event": "language_resolved",
+    "intent": {
+      "request_id": "408c3442cbe344538e0df44a69b3747a",
+      "target_class": "bottle",
+      "raw_model_output": "bottle",
+      "inference_wall_s": 5.268206692999229,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "input_kind": "text instruction; YOLO is used independently for visual confirmation"
+    }
+  },
+  {
+    "stamp": 38.9,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "NAVIGATING",
+    "event": "nav_goal_sent",
+    "target": [
+      0.4,
+      2.0,
+      0.0
+    ]
+  },
+  {
+    "stamp": 60.4,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "NAVIGATING",
+    "event": "nav_goal_result",
+    "status": 4
+  },
+  {
+    "stamp": 60.4,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_confirmation_started"
+  },
+  {
+    "stamp": 60.5,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": 0.5846525192260742,
+    "area_ratio": 0.13249947672306917,
+    "front_range": 1.8680869340896606,
+    "linear": 0.0,
+    "angular": -0.35
+  },
+  {
+    "stamp": 61.6,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": 0.4807592391967773,
+    "area_ratio": 0.1249114231715915,
+    "front_range": 1.85154390335083,
+    "linear": 0.0,
+    "angular": -0.3365314674377441
+  },
+  {
+    "stamp": 64.7,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": 0.2072880744934082,
+    "area_ratio": 0.11000603407862702,
+    "front_range": 1.806923747062683,
+    "linear": 0.0,
+    "angular": -0.14510165214538573
+  },
+  {
+    "stamp": 65.8,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": 0.023560547828674318,
+    "area_ratio": 0.11219025335872175,
+    "front_range": 1.7954425811767578,
+    "linear": 0.06,
+    "angular": -0.01649238348007202
+  },
+  {
+    "stamp": 66.9,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": -0.10090866088867187,
+    "area_ratio": 0.11285618997917482,
+    "front_range": 1.7931902408599854,
+    "linear": 0.0,
+    "angular": 0.0706360626220703
+  },
+  {
+    "stamp": 68.3,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": -0.2027766227722168,
+    "area_ratio": 0.11770456619844481,
+    "front_range": 1.787285566329956,
+    "linear": 0.0,
+    "angular": 0.14194363594055176
+  },
+  {
+    "stamp": 71.4,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": -0.01048583984375,
+    "area_ratio": 0.11577089285772975,
+    "front_range": 1.7818983793258667,
+    "linear": 0.06,
+    "angular": 0.007340087890625
+  },
+  {
+    "stamp": 72.5,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": 0.006048679351806641,
+    "area_ratio": 0.12454597533256674,
+    "front_range": 1.732678771018982,
+    "linear": 0.0,
+    "angular": -0.0042340755462646484
+  },
+  {
+    "stamp": 72.8,
+    "request_id": "408c3442cbe344538e0df44a69b3747a",
+    "state": "SUCCEEDED",
+    "event": "task_finished",
+    "report": {
+      "request_id": "408c3442cbe344538e0df44a69b3747a",
+      "stamp": 72.8,
+      "instruction": "请前往那个饮料瓶。",
+      "target_class": "bottle",
+      "success": true,
+      "reason": "yolo_confirmed_aligned_and_near",
+      "end_to_end_wall_s": 40.194765158001246,
+      "source": "local Qwen + actual Gazebo camera YOLO",
+      "coordinate_kind": "robot AMCL position",
+      "robot_x": 0.18296578806332214,
+      "robot_y": 1.9269898814632171
+    }
+  },
+  {
+    "stamp": 80.8,
+    "request_id": "97acd73257704485bbd560721b34d5d7",
+    "state": "UNDERSTANDING",
+    "event": "command_received",
+    "instruction": "请开到座椅前面。",
+    "visible_objects": [
+      "person"
+    ]
+  },
+  {
+    "stamp": 83.5,
+    "request_id": "97acd73257704485bbd560721b34d5d7",
+    "state": "UNDERSTANDING",
+    "event": "language_resolved",
+    "intent": {
+      "request_id": "97acd73257704485bbd560721b34d5d7",
+      "target_class": "chair",
+      "raw_model_output": "chair",
+      "inference_wall_s": 3.14633256900197,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "input_kind": "text instruction; YOLO is used independently for visual confirmation"
+    }
+  },
+  {
+    "stamp": 83.5,
+    "request_id": "97acd73257704485bbd560721b34d5d7",
+    "state": "NAVIGATING",
+    "event": "nav_goal_sent",
+    "target": [
+      0.4,
+      0.2,
+      0.0
+    ]
+  },
+  {
+    "stamp": 105.8,
+    "request_id": "97acd73257704485bbd560721b34d5d7",
+    "state": "NAVIGATING",
+    "event": "nav_goal_result",
+    "status": 4
+  },
+  {
+    "stamp": 105.8,
+    "request_id": "97acd73257704485bbd560721b34d5d7",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_confirmation_started"
+  },
+  {
+    "stamp": 105.9,
+    "request_id": "97acd73257704485bbd560721b34d5d7",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "chair",
+    "error": -0.16337642669677735,
+    "area_ratio": 0.1142373219273577,
+    "front_range": 1.665945291519165,
+    "linear": 0.0,
+    "angular": 0.11436349868774413
+  },
+  {
+    "stamp": 107.0,
+    "request_id": "97acd73257704485bbd560721b34d5d7",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "chair",
+    "error": -0.07732985019683838,
+    "area_ratio": 0.11580800699590175,
+    "front_range": 1.6535000801086426,
+    "linear": 0.06,
+    "angular": 0.054130895137786864
+  },
+  {
+    "stamp": 108.1,
+    "request_id": "97acd73257704485bbd560721b34d5d7",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "chair",
+    "error": -0.006769943237304688,
+    "area_ratio": 0.12314774974929606,
+    "front_range": 1.5993269681930542,
+    "linear": 0.0,
+    "angular": 0.004738960266113281
+  },
+  {
+    "stamp": 108.4,
+    "request_id": "97acd73257704485bbd560721b34d5d7",
+    "state": "SUCCEEDED",
+    "event": "task_finished",
+    "report": {
+      "request_id": "97acd73257704485bbd560721b34d5d7",
+      "stamp": 108.4,
+      "instruction": "请开到座椅前面。",
+      "target_class": "chair",
+      "success": true,
+      "reason": "yolo_confirmed_aligned_and_near",
+      "end_to_end_wall_s": 28.84028457000022,
+      "source": "local Qwen + actual Gazebo camera YOLO",
+      "coordinate_kind": "robot AMCL position",
+      "robot_x": 0.27735307834989775,
+      "robot_y": -0.009404512247886217
+    }
+  },
+  {
+    "stamp": 116.7,
+    "request_id": "736652a54c5d4f14836e1ac1e442492e",
+    "state": "UNDERSTANDING",
+    "event": "command_received",
+    "instruction": "请到工作人员身边。",
+    "visible_objects": [
+      "person"
+    ]
+  },
+  {
+    "stamp": 119.1,
+    "request_id": "736652a54c5d4f14836e1ac1e442492e",
+    "state": "UNDERSTANDING",
+    "event": "language_resolved",
+    "intent": {
+      "request_id": "736652a54c5d4f14836e1ac1e442492e",
+      "target_class": "person",
+      "raw_model_output": "person",
+      "inference_wall_s": 2.5936726719992294,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "input_kind": "text instruction; YOLO is used independently for visual confirmation"
+    }
+  },
+  {
+    "stamp": 119.1,
+    "request_id": "736652a54c5d4f14836e1ac1e442492e",
+    "state": "NAVIGATING",
+    "event": "nav_goal_sent",
+    "target": [
+      0.4,
+      -1.6,
+      0.0
+    ]
+  },
+  {
+    "stamp": 133.0,
+    "request_id": "736652a54c5d4f14836e1ac1e442492e",
+    "state": "NAVIGATING",
+    "event": "nav_goal_result",
+    "status": 4
+  },
+  {
+    "stamp": 133.0,
+    "request_id": "736652a54c5d4f14836e1ac1e442492e",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_confirmation_started"
+  },
+  {
+    "stamp": 133.1,
+    "request_id": "736652a54c5d4f14836e1ac1e442492e",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "person",
+    "error": -0.2331851005554199,
+    "area_ratio": 0.1942269758393862,
+    "front_range": 1.8650414943695068,
+    "linear": 0.0,
+    "angular": 0.16322957038879393
+  },
+  {
+    "stamp": 134.2,
+    "request_id": "736652a54c5d4f14836e1ac1e442492e",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "person",
+    "error": -0.17870807647705078,
+    "area_ratio": 0.1950804325074811,
+    "front_range": 1.8626694679260254,
+    "linear": 0.0,
+    "angular": 0.12509565353393554
+  },
+  {
+    "stamp": 135.3,
+    "request_id": "736652a54c5d4f14836e1ac1e442492e",
+    "state": "SUCCEEDED",
+    "event": "task_finished",
+    "report": {
+      "request_id": "736652a54c5d4f14836e1ac1e442492e",
+      "stamp": 135.3,
+      "instruction": "请到工作人员身边。",
+      "target_class": "person",
+      "success": true,
+      "reason": "yolo_confirmed_aligned_and_near",
+      "end_to_end_wall_s": 19.829556627002603,
+      "source": "local Qwen + actual Gazebo camera YOLO",
+      "coordinate_kind": "robot AMCL position",
+      "robot_x": 0.17646781273866177,
+      "robot_y": -1.5248766131540592
+    }
+  },
+  {
+    "stamp": 143.4,
+    "request_id": "ca50218235a34490aa16256d0d2eba89",
+    "state": "UNDERSTANDING",
+    "event": "command_received",
+    "instruction": "请前往那个饮料瓶。",
+    "visible_objects": []
+  },
+  {
+    "stamp": 145.6,
+    "request_id": "ca50218235a34490aa16256d0d2eba89",
+    "state": "UNDERSTANDING",
+    "event": "language_resolved",
+    "intent": {
+      "request_id": "ca50218235a34490aa16256d0d2eba89",
+      "target_class": "bottle",
+      "raw_model_output": "bottle",
+      "inference_wall_s": 2.1857822439997108,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "input_kind": "text instruction; YOLO is used independently for visual confirmation"
+    }
+  },
+  {
+    "stamp": 145.7,
+    "request_id": "ca50218235a34490aa16256d0d2eba89",
+    "state": "NAVIGATING",
+    "event": "nav_goal_sent",
+    "target": [
+      0.4,
+      2.0,
+      0.0
+    ]
+  },
+  {
+    "stamp": 173.9,
+    "request_id": "ca50218235a34490aa16256d0d2eba89",
+    "state": "NAVIGATING",
+    "event": "nav_goal_result",
+    "status": 4
+  },
+  {
+    "stamp": 173.9,
+    "request_id": "ca50218235a34490aa16256d0d2eba89",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_confirmation_started"
+  },
+  {
+    "stamp": 174.0,
+    "request_id": "ca50218235a34490aa16256d0d2eba89",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": 0.2621782302856445,
+    "area_ratio": 0.12397270549302145,
+    "front_range": 1.786332607269287,
+    "linear": 0.0,
+    "angular": -0.18352476119995115
+  },
+  {
+    "stamp": 175.1,
+    "request_id": "ca50218235a34490aa16256d0d2eba89",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": 0.2654419898986816,
+    "area_ratio": 0.11922521917030432,
+    "front_range": 1.758906602859497,
+    "linear": 0.0,
+    "angular": -0.1858093929290771
+  },
+  {
+    "stamp": 176.2,
+    "request_id": "ca50218235a34490aa16256d0d2eba89",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": 0.01934642791748047,
+    "area_ratio": 0.1217735307863101,
+    "front_range": 1.731698989868164,
+    "linear": 0.0,
+    "angular": -0.013542499542236328
+  },
+  {
+    "stamp": 176.6,
+    "request_id": "ca50218235a34490aa16256d0d2eba89",
+    "state": "SUCCEEDED",
+    "event": "task_finished",
+    "report": {
+      "request_id": "ca50218235a34490aa16256d0d2eba89",
+      "stamp": 176.6,
+      "instruction": "请前往那个饮料瓶。",
+      "target_class": "bottle",
+      "success": true,
+      "reason": "yolo_confirmed_aligned_and_near",
+      "end_to_end_wall_s": 33.80260226500104,
+      "source": "local Qwen + actual Gazebo camera YOLO",
+      "coordinate_kind": "robot AMCL position",
+      "robot_x": 0.2758518425860149,
+      "robot_y": 1.824972706485065
+    }
+  },
+  {
+    "stamp": 184.8,
+    "request_id": "f8e8cffc3674474799350d99dce2aebe",
+    "state": "UNDERSTANDING",
+    "event": "command_received",
+    "instruction": "请开到座椅前面。",
+    "visible_objects": [
+      "person"
+    ]
+  },
+  {
+    "stamp": 187.4,
+    "request_id": "f8e8cffc3674474799350d99dce2aebe",
+    "state": "UNDERSTANDING",
+    "event": "language_resolved",
+    "intent": {
+      "request_id": "f8e8cffc3674474799350d99dce2aebe",
+      "target_class": "chair",
+      "raw_model_output": "chair",
+      "inference_wall_s": 2.8914471640018746,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "input_kind": "text instruction; YOLO is used independently for visual confirmation"
+    }
+  },
+  {
+    "stamp": 187.5,
+    "request_id": "f8e8cffc3674474799350d99dce2aebe",
+    "state": "NAVIGATING",
+    "event": "nav_goal_sent",
+    "target": [
+      0.4,
+      0.2,
+      0.0
+    ]
+  },
+  {
+    "stamp": 220.9,
+    "request_id": "f8e8cffc3674474799350d99dce2aebe",
+    "state": "NAVIGATING",
+    "event": "nav_goal_result",
+    "status": 4
+  },
+  {
+    "stamp": 220.9,
+    "request_id": "f8e8cffc3674474799350d99dce2aebe",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_confirmation_started"
+  },
+  {
+    "stamp": 221.0,
+    "request_id": "f8e8cffc3674474799350d99dce2aebe",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "chair",
+    "error": 0.26410465240478515,
+    "area_ratio": 0.1289332921336366,
+    "front_range": 1.520413875579834,
+    "linear": 0.0,
+    "angular": -0.18487325668334958
+  },
+  {
+    "stamp": 222.1,
+    "request_id": "f8e8cffc3674474799350d99dce2aebe",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "chair",
+    "error": 0.24085025787353515,
+    "area_ratio": 0.12934644502412992,
+    "front_range": 1.5081392526626587,
+    "linear": 0.0,
+    "angular": -0.1685951805114746
+  },
+  {
+    "stamp": 223.2,
+    "request_id": "f8e8cffc3674474799350d99dce2aebe",
+    "state": "SUCCEEDED",
+    "event": "task_finished",
+    "report": {
+      "request_id": "f8e8cffc3674474799350d99dce2aebe",
+      "stamp": 223.2,
+      "instruction": "请开到座椅前面。",
+      "target_class": "chair",
+      "success": true,
+      "reason": "yolo_confirmed_aligned_and_near",
+      "end_to_end_wall_s": 39.30462714899841,
+      "source": "local Qwen + actual Gazebo camera YOLO",
+      "coordinate_kind": "robot AMCL position",
+      "robot_x": 0.456540448200816,
+      "robot_y": 0.44026995185249773
+    }
+  },
+  {
+    "stamp": 231.5,
+    "request_id": "8cd5b16540434a21a5659b8f5127633d",
+    "state": "UNDERSTANDING",
+    "event": "command_received",
+    "instruction": "请到工作人员身边。",
+    "visible_objects": [
+      "person"
+    ]
+  },
+  {
+    "stamp": 234.2,
+    "request_id": "8cd5b16540434a21a5659b8f5127633d",
+    "state": "UNDERSTANDING",
+    "event": "language_resolved",
+    "intent": {
+      "request_id": "8cd5b16540434a21a5659b8f5127633d",
+      "target_class": "person",
+      "raw_model_output": "person",
+      "inference_wall_s": 2.928457971000171,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "input_kind": "text instruction; YOLO is used independently for visual confirmation"
+    }
+  },
+  {
+    "stamp": 234.3,
+    "request_id": "8cd5b16540434a21a5659b8f5127633d",
+    "state": "NAVIGATING",
+    "event": "nav_goal_sent",
+    "target": [
+      0.4,
+      -1.6,
+      0.0
+    ]
+  },
+  {
+    "stamp": 248.2,
+    "request_id": "8cd5b16540434a21a5659b8f5127633d",
+    "state": "NAVIGATING",
+    "event": "nav_goal_result",
+    "status": 4
+  },
+  {
+    "stamp": 248.2,
+    "request_id": "8cd5b16540434a21a5659b8f5127633d",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_confirmation_started"
+  },
+  {
+    "stamp": 248.3,
+    "request_id": "8cd5b16540434a21a5659b8f5127633d",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "person",
+    "error": -0.2528374671936035,
+    "area_ratio": 0.19690092315143679,
+    "front_range": 1.865765929222107,
+    "linear": 0.0,
+    "angular": 0.17698622703552244
+  },
+  {
+    "stamp": 249.4,
+    "request_id": "8cd5b16540434a21a5659b8f5127633d",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "person",
+    "error": -0.12032907009124756,
+    "area_ratio": 0.19446562568225545,
+    "front_range": 1.8575809001922607,
+    "linear": 0.0,
+    "angular": 0.08423034906387329
+  },
+  {
+    "stamp": 250.2,
+    "request_id": "8cd5b16540434a21a5659b8f5127633d",
+    "state": "SUCCEEDED",
+    "event": "task_finished",
+    "report": {
+      "request_id": "8cd5b16540434a21a5659b8f5127633d",
+      "stamp": 250.2,
+      "instruction": "请到工作人员身边。",
+      "target_class": "person",
+      "success": true,
+      "reason": "yolo_confirmed_aligned_and_near",
+      "end_to_end_wall_s": 19.345231230003264,
+      "source": "local Qwen + actual Gazebo camera YOLO",
+      "coordinate_kind": "robot AMCL position",
+      "robot_x": 0.1816626901035898,
+      "robot_y": -1.5181462103192875
+    }
+  },
+  {
+    "stamp": 258.4,
+    "request_id": "40cdee24aa5944f7b305779ae622a49a",
+    "state": "UNDERSTANDING",
+    "event": "command_received",
+    "instruction": "请前往那个饮料瓶。",
+    "visible_objects": [
+      "person"
+    ]
+  },
+  {
+    "stamp": 260.5,
+    "request_id": "40cdee24aa5944f7b305779ae622a49a",
+    "state": "UNDERSTANDING",
+    "event": "language_resolved",
+    "intent": {
+      "request_id": "40cdee24aa5944f7b305779ae622a49a",
+      "target_class": "bottle",
+      "raw_model_output": "bottle",
+      "inference_wall_s": 2.3642952520021936,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "input_kind": "text instruction; YOLO is used independently for visual confirmation"
+    }
+  },
+  {
+    "stamp": 260.6,
+    "request_id": "40cdee24aa5944f7b305779ae622a49a",
+    "state": "NAVIGATING",
+    "event": "nav_goal_sent",
+    "target": [
+      0.4,
+      2.0,
+      0.0
+    ]
+  },
+  {
+    "stamp": 285.0,
+    "request_id": "40cdee24aa5944f7b305779ae622a49a",
+    "state": "NAVIGATING",
+    "event": "nav_goal_result",
+    "status": 4
+  },
+  {
+    "stamp": 285.0,
+    "request_id": "40cdee24aa5944f7b305779ae622a49a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_confirmation_started"
+  },
+  {
+    "stamp": 287.5,
+    "request_id": "40cdee24aa5944f7b305779ae622a49a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": 0.44166364669799807,
+    "area_ratio": 0.13118291208750937,
+    "front_range": 1.797350287437439,
+    "linear": 0.0,
+    "angular": -0.3091645526885986
+  },
+  {
+    "stamp": 288.6,
+    "request_id": "40cdee24aa5944f7b305779ae622a49a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": 0.0698735237121582,
+    "area_ratio": 0.11966497946508753,
+    "front_range": 1.769503116607666,
+    "linear": 0.06,
+    "angular": -0.048911466598510735
+  },
+  {
+    "stamp": 289.7,
+    "request_id": "40cdee24aa5944f7b305779ae622a49a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": -0.009766960144042968,
+    "area_ratio": 0.12411909495046226,
+    "front_range": 1.7230263948440552,
+    "linear": 0.0,
+    "angular": 0.006836872100830078
+  },
+  {
+    "stamp": 290.8,
+    "request_id": "40cdee24aa5944f7b305779ae622a49a",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "bottle",
+    "error": -0.0061409235000610355,
+    "area_ratio": 0.12697143583691436,
+    "front_range": 1.7215830087661743,
+    "linear": 0.0,
+    "angular": 0.004298646450042724
+  },
+  {
+    "stamp": 291.3,
+    "request_id": "40cdee24aa5944f7b305779ae622a49a",
+    "state": "SUCCEEDED",
+    "event": "task_finished",
+    "report": {
+      "request_id": "40cdee24aa5944f7b305779ae622a49a",
+      "stamp": 291.3,
+      "instruction": "请前往那个饮料瓶。",
+      "target_class": "bottle",
+      "success": true,
+      "reason": "yolo_confirmed_aligned_and_near",
+      "end_to_end_wall_s": 33.77688871400096,
+      "source": "local Qwen + actual Gazebo camera YOLO",
+      "coordinate_kind": "robot AMCL position",
+      "robot_x": 0.22638478178600108,
+      "robot_y": 1.87963984911742
+    }
+  },
+  {
+    "stamp": 299.5,
+    "request_id": "99b269b594514c83a06cb00618cc07a7",
+    "state": "UNDERSTANDING",
+    "event": "command_received",
+    "instruction": "请开到座椅前面。",
+    "visible_objects": [
+      "person"
+    ]
+  },
+  {
+    "stamp": 301.7,
+    "request_id": "99b269b594514c83a06cb00618cc07a7",
+    "state": "UNDERSTANDING",
+    "event": "language_resolved",
+    "intent": {
+      "request_id": "99b269b594514c83a06cb00618cc07a7",
+      "target_class": "chair",
+      "raw_model_output": "chair",
+      "inference_wall_s": 2.6075638010006514,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "input_kind": "text instruction; YOLO is used independently for visual confirmation"
+    }
+  },
+  {
+    "stamp": 301.8,
+    "request_id": "99b269b594514c83a06cb00618cc07a7",
+    "state": "NAVIGATING",
+    "event": "nav_goal_sent",
+    "target": [
+      0.4,
+      0.2,
+      0.0
+    ]
+  },
+  {
+    "stamp": 332.2,
+    "request_id": "99b269b594514c83a06cb00618cc07a7",
+    "state": "NAVIGATING",
+    "event": "nav_goal_result",
+    "status": 4
+  },
+  {
+    "stamp": 332.2,
+    "request_id": "99b269b594514c83a06cb00618cc07a7",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_confirmation_started"
+  },
+  {
+    "stamp": 332.3,
+    "request_id": "99b269b594514c83a06cb00618cc07a7",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "chair",
+    "error": 0.5556991577148438,
+    "area_ratio": 0.17876079450556365,
+    "front_range": 1.4701948165893555,
+    "linear": 0.0,
+    "angular": -0.35
+  },
+  {
+    "stamp": 333.4,
+    "request_id": "99b269b594514c83a06cb00618cc07a7",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "chair",
+    "error": 0.40544929504394533,
+    "area_ratio": 0.17444485676431212,
+    "front_range": 1.4449679851531982,
+    "linear": 0.0,
+    "angular": -0.28381450653076173
+  },
+  {
+    "stamp": 334.5,
+    "request_id": "99b269b594514c83a06cb00618cc07a7",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "chair",
+    "error": 0.042274093627929686,
+    "area_ratio": 0.1598305815237412,
+    "front_range": 1.4198352098464966,
+    "linear": 0.0,
+    "angular": -0.029591865539550778
+  },
+  {
+    "stamp": 334.8,
+    "request_id": "99b269b594514c83a06cb00618cc07a7",
+    "state": "SUCCEEDED",
+    "event": "task_finished",
+    "report": {
+      "request_id": "99b269b594514c83a06cb00618cc07a7",
+      "stamp": 334.8,
+      "instruction": "请开到座椅前面。",
+      "target_class": "chair",
+      "success": true,
+      "reason": "yolo_confirmed_aligned_and_near",
+      "end_to_end_wall_s": 36.415158976000384,
+      "source": "local Qwen + actual Gazebo camera YOLO",
+      "coordinate_kind": "robot AMCL position",
+      "robot_x": 0.5616670203299293,
+      "robot_y": 0.11462220265487955
+    }
+  },
+  {
+    "stamp": 342.1,
+    "request_id": "cabb0792024b4958a9368e7ce2116beb",
+    "state": "UNDERSTANDING",
+    "event": "command_received",
+    "instruction": "请到工作人员身边。",
+    "visible_objects": [
+      "person"
+    ]
+  },
+  {
+    "stamp": 344.1,
+    "request_id": "cabb0792024b4958a9368e7ce2116beb",
+    "state": "UNDERSTANDING",
+    "event": "language_resolved",
+    "intent": {
+      "request_id": "cabb0792024b4958a9368e7ce2116beb",
+      "target_class": "person",
+      "raw_model_output": "person",
+      "inference_wall_s": 2.0039146880008047,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "input_kind": "text instruction; YOLO is used independently for visual confirmation"
+    }
+  },
+  {
+    "stamp": 344.2,
+    "request_id": "cabb0792024b4958a9368e7ce2116beb",
+    "state": "NAVIGATING",
+    "event": "nav_goal_sent",
+    "target": [
+      0.4,
+      -1.6,
+      0.0
+    ]
+  },
+  {
+    "stamp": 359.7,
+    "request_id": "cabb0792024b4958a9368e7ce2116beb",
+    "state": "NAVIGATING",
+    "event": "nav_goal_result",
+    "status": 4
+  },
+  {
+    "stamp": 359.7,
+    "request_id": "cabb0792024b4958a9368e7ce2116beb",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_confirmation_started"
+  },
+  {
+    "stamp": 359.8,
+    "request_id": "cabb0792024b4958a9368e7ce2116beb",
+    "state": "VISUAL_ALIGN",
+    "event": "visual_servo",
+    "target": "person",
+    "error": -0.03420839309692383,
+    "area_ratio": 0.2013775883904782,
+    "front_range": 1.7458308935165405,
+    "linear": 0.0,
+    "angular": 0.023945875167846676
+  },
+  {
+    "stamp": 360.2,
+    "request_id": "cabb0792024b4958a9368e7ce2116beb",
+    "state": "SUCCEEDED",
+    "event": "task_finished",
+    "report": {
+      "request_id": "cabb0792024b4958a9368e7ce2116beb",
+      "stamp": 360.2,
+      "instruction": "请到工作人员身边。",
+      "target_class": "person",
+      "success": true,
+      "reason": "yolo_confirmed_aligned_and_near",
+      "end_to_end_wall_s": 18.561432966998836,
+      "source": "local Qwen + actual Gazebo camera YOLO",
+      "coordinate_kind": "robot AMCL position",
+      "robot_x": 0.09255645971818321,
+      "robot_y": -1.5364189635788046
+    }
+  }
+]

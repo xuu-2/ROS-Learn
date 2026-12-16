@@ -1,0 +1,70 @@
+[
+  {
+    "repeat": 1,
+    "expected": "bottle",
+    "request_id": "4c62d7fa2f304542a7ae87cac4756098",
+    "stamp": 633.2,
+    "instruction": "请前往那个饮料瓶。",
+    "target_class": "bottle",
+    "success": false,
+    "reason": "target_not_visually_confirmed",
+    "end_to_end_wall_s": 68.90372573400236,
+    "source": "local Qwen + actual Gazebo camera YOLO",
+    "coordinate_kind": "robot AMCL position",
+    "robot_x": 0.34930537145110785,
+    "robot_y": 2.0969618142163093,
+    "truth_x": 0.3576070520281278,
+    "truth_y": 2.1244967684883007,
+    "distance_to_target_m": 1.6741423918851965,
+    "stop_drift_m": 3.085853461259993e-05,
+    "actual_detections": [],
+    "verified_success": false
+  },
+  {
+    "repeat": 1,
+    "expected": "chair",
+    "request_id": "c5fc5d5202b441a3bafa9c140a28b4d3",
+    "stamp": 693.2,
+    "instruction": "请开到座椅前面。",
+    "target_class": "chair",
+    "success": false,
+    "reason": "target_not_visually_confirmed",
+    "end_to_end_wall_s": 53.09722532500018,
+    "source": "local Qwen + actual Gazebo camera YOLO",
+    "coordinate_kind": "robot AMCL position",
+    "robot_x": 0.2797889458100972,
+    "robot_y": 0.019316430533819443,
+    "truth_x": 0.3785102690607363,
+    "truth_y": 0.04646678916769922,
+    "distance_to_target_m": 1.622155390225314,
+    "stop_drift_m": 3.2719756259739385e-05,
+    "actual_detections": [],
+    "verified_success": false
+  },
+  {
+    "repeat": 1,
+    "expected": "person",
+    "request_id": "3d3140aedd7d4b5c9c96762adc74ab44",
+    "stamp": 718.8,
+    "instruction": "请到工作人员身边。",
+    "target_class": "person",
+    "success": true,
+    "reason": "yolo_confirmed_aligned_and_near",
+    "end_to_end_wall_s": 17.85791180200249,
+    "source": "local Qwen + actual Gazebo camera YOLO",
+    "coordinate_kind": "robot AMCL position",
+    "robot_x": 0.10436504434476888,
+    "robot_y": -1.4589417475393185,
+    "truth_x": 0.22681074090405157,
+    "truth_y": -1.4768774735648162,
+    "distance_to_target_m": 1.8023896126151788,
+    "stop_drift_m": 3.2759921147051325e-05,
+    "actual_detections": [
+      {
+        "class": "person",
+        "confidence": 0.9432876706123352
+      }
+    ],
+    "verified_success": true
+  }
+]

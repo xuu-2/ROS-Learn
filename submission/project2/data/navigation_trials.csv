@@ -1,0 +1,10 @@
+repeat,expected,target_class,verified_success,end_to_end_wall_s,distance_to_target_m,stop_drift_m,reason
+1,bottle,bottle,True,40.194765158001246,1.7060198276313596,3.255678184140221e-05,yolo_confirmed_aligned_and_near
+1,chair,chair,True,28.84028457000022,1.57357738541674,3.21228635426676e-05,yolo_confirmed_aligned_and_near
+1,person,person,True,19.829556627002603,1.8449157503631533,3.109373219642914e-05,yolo_confirmed_aligned_and_near
+2,bottle,bottle,True,33.80260226500104,1.703990310242937,3.338097345268776e-05,yolo_confirmed_aligned_and_near
+2,chair,chair,True,39.30462714899841,1.534565258881029,3.491884740889341e-05,yolo_confirmed_aligned_and_near
+2,person,person,True,19.345231230003264,1.8436211699758973,3.0313015048137035e-05,yolo_confirmed_aligned_and_near
+3,bottle,bottle,True,33.77688871400096,1.692945122800381,3.2681117207159954e-05,yolo_confirmed_aligned_and_near
+3,chair,chair,True,36.415158976000384,1.393036252347048,2.996336505305026e-05,yolo_confirmed_aligned_and_near
+3,person,person,True,18.561432966998836,1.7299102204226666,3.303078375849229e-05,yolo_confirmed_aligned_and_near
