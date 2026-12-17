@@ -66,7 +66,7 @@ s=f"""# ROS 2 无人系统课程 · 实验 01–10 作业记录
 
 **补跑与整理日期：2026-12-01。** 环境：WSL 2、Ubuntu 22.04、ROS 2 Humble、Gazebo Classic 11.10.2、TurtleBot3 Waffle Pi。
 
-> 实验 01–08 已整理运行证据；实验 09 仿真部分已完成，**真实摄像头棋盘格标定待补**；实验 10 完成仿真相机管线与参考图检测对比。表格来自本机 CSV/JSON，原有截图单独标注。未执行 GitHub 上传。
+> 实验 01–08 已整理运行证据；实验 09 已完成仿真和[实拍标定](submission/lab09-calibration/README.md)；实验 10 完成仿真相机管线与参考图检测对比。表格来自本机 CSV/JSON，原有截图单独标注。
 
 ## 提交检查索引
 
@@ -80,7 +80,7 @@ s=f"""# ROS 2 无人系统课程 · 实验 01–10 作业记录
 | 06 AMCL | 五点误差、两组粒子数、错误初值重定位 | [指标](submission/data/lab06_summary.json) |
 | 07 Nav2 | 四航点自主到达、命令行动作、导航短录屏 | [结果](submission/data/lab07_navigation.csv) |
 | 08 调参 | A/B 各三轮，共 24 次目标 | [汇总](submission/data/lab08_summary.json) |
-| 09 视觉 | 蓝色目标分割、中心坐标、仿真内参；真实标定待补 | [内参](submission/data/camera_info.json) |
+| 09 视觉 | 蓝色目标分割、中心坐标、仿真内参、[实拍标定](submission/lab09-calibration/README.md) | [内参](submission/data/camera_info.json) |
 | 10 YOLO | 三阈值、两模型、实际 ROS 检测消息与频率 | [消息](submission/data/lab10_yolov8s_0.5.json) |
 
 ## Lab 01 · 环境搭建与验证
@@ -157,7 +157,7 @@ my_sensor 位于 base_footprint 前方 0.20 m、上方 0.15 m，俯仰 15°。�
 
 {pic('lab06_particles.png','实测粒子云：分散、收敛、错误初值与重定位')}
 
-上图是保存真实粒子云后绘制的数据图，**不是伪造 RViz 截图**。本机 /particle_cloud 类型为 nav2_msgs/ParticleCloud，RViz 使用 nav2_rviz_plugins/ParticleCloud，不能直接套课程示例的 PoseArray。
+上图是保存真实粒子云后绘制的数据图。本机 /particle_cloud 类型为 nav2_msgs/ParticleCloud，RViz 使用 nav2_rviz_plugins/ParticleCloud，不能直接套课程示例的 PoseArray。
 
 {table(rows('lab06_relocalization.csv'),[('阶段',lambda v:v['point']),('位置误差/m',lambda v:f(v['position_error_m'])),('朝向误差/°',lambda v:f(v['yaw_error_deg']))])}
 
@@ -223,7 +223,11 @@ D = {ci['d']}
 
 fx={ci['k'][0]:.3f}、fy={ci['k'][4]:.3f} 为像素焦距，cx={ci['k'][2]}、cy={ci['k'][5]} 为主点。仿真使用理想无畸变模型，所以 D 全零；不能将此冒充真实镜头标定。
 
-**待补真实摄像头标定**：当前没有实拍棋盘格数据，未标记完成。见 [待补说明](submission/CAMERA_CALIBRATION_TODO.md)。
+**2026-12-17 已完成笔记本相机标定。** 采用 11×8 格 ChArUco 板和 24 张 1280×720 实拍图，1,525 个角点的重投影 RMS 为 1.167 像素。实测 fx=884.359、fy=884.743、cx=633.279、cy=383.254。画面左右边缘样本较少，求解时固定 k3=0。
+
+[实拍标定报告与畸变系数](submission/lab09-calibration/README.md) · [ROS 参数 YAML](submission/lab09-calibration/camera.yaml)
+
+![角点覆盖与逐张误差](submission/lab09-calibration/quality.png)
 
 ## Lab 10 · YOLO 目标检测
 
@@ -252,7 +256,7 @@ n 模型的三个阈值在本图检出数相同，不能据此宣称降低阈值
 
 详见 [重跑说明](tools/labs/README.md)。截图、图表和 CSV 均为相对路径，上传 GitHub 请保持目录结构。虚拟环境、构建目录和模型权重已忽略。原有 sim.launch.py 与 sim.rviz 用户修改保留。
 
-本报告保留真实未完成项：实验 09 的真实标定待补，手动遥控/旧建图过程未伪造重录，导航 GIF 为过程片段而非全程。
+本报告保留真实未完成项：手动遥控/旧建图过程未伪造重录，导航 GIF 为过程片段而非全程。
 """
 (ROOT/'README.md').write_text(s)
 print(json.dumps({'localization':loc,'navigation':nav},indent=2))
