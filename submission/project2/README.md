@@ -65,7 +65,7 @@ flowchart LR
 - 目标类别仅 bottle/chair/person，位置预置在语义地图。地图按已知仿真几何栅格化，不是本项目新跑出的 SLAM 图。
 - 15条语言测试中复合顺序句、二选一句产生非枚举输出并拒绝；“去苹果那里”误输出 person。这说明合法枚举也可能语义错误，原型只适合受控场景演示。
 - 首轮瓶子/椅子到达后未确认目标，按失败保存。通过照片投影调参与有限转向搜索改善后再做九次重复测试，未删除首轮失败。开发调整用过该场景，当前结果不是独立泛化评估。
-- 真实摄像头标定、真实小车迁移、教师确认、互评与个人反思签字仍由实际参与者完成。
+- [实验 09 笔记本摄像头标定](../lab09-calibration/README.md) 已完成。题目二仍使用 Gazebo 相机，尚未迁移至实车。
 
 原始文件：[语言测试](data/language_holdout.json)、[逐次导航](data/release.json)、[首轮失败](data/pilot.json)、[事件时间线](data/release_events.json)、[保护检查](data/guard_checks.json)、[模型固定版本与校验](data/model_download_manifest.json)、[照片出处](data/texture_sources.json)。
 
