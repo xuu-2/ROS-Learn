@@ -31,4 +31,4 @@ bash ~/ai-unmanned-systems-course/tools/labs/run_semantic.sh all
 
 [课程实验记录](https://github.com/xuu-2/ROS-Learn/tree/main) · [原课程介绍](README.course.md) · [课程实验要求](docs/labs) · [项目要求](project/大作业题目.md)
 
-题目二使用独立分支 project2-semantic-navigation。[实验 09 的实拍标定](submission/lab09-calibration/README.md) 已于 2026-12-17 完成。现场互评与教师确认仍待完成。
+题目二使用独立分支 project2-semantic-navigation。课程实验请查看 [main 分支](https://github.com/xuu-2/ROS-Learn/tree/main)。现场互评与教师确认仍待完成。

@@ -83,7 +83,7 @@ flowchart LR
 - 目标类别仅 bottle/chair/person，位置预置在语义地图。地图按已知仿真几何栅格化，不是本项目新跑出的 SLAM 图。
 - 15条语言测试中复合顺序句、二选一句产生非枚举输出并拒绝；“去苹果那里”误输出 person。这说明合法枚举也可能语义错误，原型只适合受控场景演示。
 - 首轮瓶子/椅子到达后未确认目标，按失败保存。通过照片投影调参与有限转向搜索改善后再做九次重复测试，未删除首轮失败。开发调整用过该场景，当前结果不是独立泛化评估。
-- [实验 09 笔记本摄像头标定](../lab09-calibration/README.md) 已完成。题目二仍使用 Gazebo 相机，尚未迁移至实车。
+- 题目二仍使用 Gazebo 相机，尚未迁移至实车。
 
 原始文件：[语言测试](data/language_holdout.json)、[逐次导航](data/release.json)、[首轮失败](data/pilot.json)、[事件时间线](data/release_events.json)、[保护检查](data/guard_checks.json)、[模型固定版本与校验](data/model_download_manifest.json)、[照片出处](data/texture_sources.json)。
 
@@ -120,7 +120,7 @@ bash ~/ai-unmanned-systems-course/tools/labs/run_semantic.sh all
 
 [课程实验记录](https://github.com/xuu-2/ROS-Learn/tree/main) · [原课程介绍](README.course.md) · [课程实验要求](docs/labs) · [项目要求](project/大作业题目.md)
 
-题目二使用独立分支 project2-semantic-navigation。[实验 09 的实拍标定](submission/lab09-calibration/README.md) 已于 2026-12-17 完成。现场互评与教师确认仍待完成。
+题目二使用独立分支 project2-semantic-navigation。课程实验请查看 [main 分支](https://github.com/xuu-2/ROS-Learn/tree/main)。现场互评与教师确认仍待完成。
 """,encoding='utf-8')
 (P/'TECHNICAL_REPORT.md').write_text(f"""# 课程技术报告：基于本地语言模型与视觉闭环的语义导航
 

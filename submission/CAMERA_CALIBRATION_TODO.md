@@ -1,5 +1,3 @@
-# 实验 09 · 真实相机标定已完成
+# 实验 09 · 相机标定
 
-2026-12-17 使用笔记本摄像头与实物 ChArUco 板完成标定，分辨率 1280×720，24 张实拍图，重投影 RMS 1.167 像素。
-
-[标定报告与复算方法](lab09-calibration/README.md) · [ROS 相机参数](lab09-calibration/camera.yaml) · [逐帧误差与内参](lab09-calibration/result.json)
+[实验报告、相机参数和复算步骤](https://github.com/xuu-2/ROS-Learn/tree/main/submission/lab09-calibration) 统一维护在课程实验分支 main。
