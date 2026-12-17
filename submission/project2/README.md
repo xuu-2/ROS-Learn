@@ -2,7 +2,7 @@
 
 中文指令 → 本地 Qwen2.5-0.5B-Instruct → 目标类别 → Nav2 接近 → 实际相机 YOLOv8 → 对准、停车与上报。2026-12-16 在 WSL2 / Ubuntu22.04 / ROS2 Humble / Gazebo Classic / TurtleBot3 Waffle Pi 上实测。
 
-[一键运行与复现](REPRODUCE.md) · [技术报告](TECHNICAL_REPORT.md) · [M1 开题材料](M1_PROPOSAL.md) · [演示视频](evidence/semantic_demo.mp4) · [答辩讲稿](DEMO_SCRIPT.md) · [原始数据](data)
+[一键运行与复现](REPRODUCE.md) · [技术报告](TECHNICAL_REPORT.md)  · [演示视频](evidence/semantic_demo.mp4) · [原始数据](data)
 
 ## 实测指标
 
