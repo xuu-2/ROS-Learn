@@ -60,28 +60,7 @@ ys=[json.loads((DATA/f'lab10_yolov8n_{c}.json').read_text()) for c in [.3,.5,.7]
 ysmall=json.loads((DATA/'lab10_yolov8s_0.5.json').read_text());ci=json.loads((DATA/'camera_info.json').read_text())
 assert 'sum=7' in (ROOT/'submission/logs/lab02_service.log').read_text()
 assert 'SUCCEEDED' in (ROOT/'submission/logs/lab02_action.log').read_text()
-s=f"""# ROS 2 无人系统课程 · 实验 01–10 作业记录
-
-基于 [课程原仓库](https://gitee.com/kuangyucong/ai-unmanned-systems-course/tree/master/docs/labs)。[原课程介绍](README.course.md) · [实验要求](docs/labs) · [重跑说明](tools/labs/README.md)。
-
-**补跑与整理日期：2026-12-01。** 环境：WSL 2、Ubuntu 22.04、ROS 2 Humble、Gazebo Classic 11.10.2、TurtleBot3 Waffle Pi。
-
-> 实验 01–08 已整理运行证据；实验 09 已完成仿真和[实拍标定](submission/lab09-calibration/README.md)；实验 10 完成仿真相机管线与参考图检测对比。表格来自本机 CSV/JSON，原有截图单独标注。
-
-## 提交检查索引
-
-| 实验 | 核查与补做 | 原始材料 |
-| --- | --- | --- |
-| 01 环境 | 重新编译，验证话题、Gazebo 与 RViz | [日志](submission/logs/lab01_environment.log) |
-| 02 通信 | 发布/订阅、异步服务链、动作反馈及成功结果 | [验证脚本](tools/labs/verify_lab02.py) |
-| 03 仿真与 TF | 仿真运动、重生成并标注 TF 树 | [TF 图](submission/evidence/lab03_tf_tree.png) |
-| 04 TF 与里程计 | 广播/监听、方形轨迹 3 轮、一维滤波 | [漂移 CSV](submission/data/lab04_drift.csv) |
-| 05 SLAM | 原有地图归档，并用于定位导航实测 | [地图 YAML](maps/map.yaml) |
-| 06 AMCL | 五点误差、两组粒子数、错误初值重定位 | [指标](submission/data/lab06_summary.json) |
-| 07 Nav2 | 四航点自主到达、命令行动作、导航短录屏 | [结果](submission/data/lab07_navigation.csv) |
-| 08 调参 | A/B 各三轮，共 24 次目标 | [汇总](submission/data/lab08_summary.json) |
-| 09 视觉 | 蓝色目标分割、中心坐标、仿真内参、[实拍标定](submission/lab09-calibration/README.md) | [内参](submission/data/camera_info.json) |
-| 10 YOLO | 三阈值、两模型、实际 ROS 检测消息与频率 | [消息](submission/data/lab10_yolov8s_0.5.json) |
+s=f"""<a id="lab-01"></a>
 
 ## Lab 01 · 环境搭建与验证
 
@@ -91,6 +70,8 @@ s=f"""# ROS 2 无人系统课程 · 实验 01–10 作业记录
 {pic('original/provided-1.png','原有话题列表截图')}
 
 无人系统的感知层获取相机/激光信息，决策层安排巡检任务，规划层生成路径，控制层执行底盘速度指令。
+
+<a id="lab-02"></a>
 
 ## Lab 02 · 话题、服务、动作
 
@@ -106,6 +87,8 @@ order=8 的动作返回 [0,1,1,2,3,5,8,13]，状态 SUCCEEDED，见 [完整反�
 
 话题适合持续传图像/里程计；服务适合单次状态查询；动作适合带反馈、可取消的长时导航任务。
 
+<a id="lab-03"></a>
+
 ## Lab 03 · 仿真、机器人模型与 TF
 
 {pic('original/provided-2.png','原有 Gazebo 激光显示截图')}
@@ -116,6 +99,8 @@ order=8 的动作返回 [0,1,1,2,3,5,8,13]，状态 SUCCEEDED，见 [完整反�
 标注的两条链：map → odom → base_footprint → base_link → base_scan；map → odom → base_footprint → base_link → camera_link → camera_rgb_frame → camera_rgb_optical_frame。蓝色为底盘/激光，绿色为相机，橙色为自定义传感器。
 
 odom 是连续局部参考系；base_link 固定在机体上，随机器人运动。/cmd_vel 是速度命令，/odom 是位姿/速度估计。本次默认仿真的 /odom 来自世界真值；实验 04 单独切到编码器模式。运动由程序向相同速度接口发指令并由 Nav2 驱动，未另补录人工键盘按键过程。
+
+<a id="lab-04"></a>
 
 ## Lab 04 · TF2、里程计与滤波
 
@@ -137,6 +122,8 @@ my_sensor 位于 base_footprint 前方 0.20 m、上方 0.15 m，俯仰 15°。�
 
 插件默认世界位姿及编码器取值可核对 [Gazebo ROS 官方源码](https://github.com/ros-simulation/gazebo_ros_pkgs/blob/ros2/gazebo_plugins/src/gazebo_ros_diff_drive.cpp)。
 
+<a id="lab-05"></a>
+
 ## Lab 05 · SLAM 地图保存
 
 此前家目录中的地图已归档为 [map.pgm](maps/map.pgm) 与 [map.yaml](maps/map.yaml)，未覆盖原文件。本次用它成功完成 AMCL 和 Nav2；未伪造此前手动建图或回环录像。
@@ -146,6 +133,8 @@ my_sensor 位于 base_footprint 前方 0.20 m、上方 0.15 m，俯仰 15°。�
 {pic('map_original.png','此前保存的地图，直接从 PGM 导出显示')}
 
 闭环把重访区域的新旧观测联系起来，减少累计漂移引起的地图错位、重影；实际建图应低速、避免急转并覆盖已走区域。
+
+<a id="lab-06"></a>
 
 ## Lab 06 · AMCL 定位与重定位
 
@@ -164,6 +153,8 @@ my_sensor 位于 base_footprint 前方 0.20 m、上方 0.15 m，俯仰 15°。�
 错误初值设为 (-1.4,-0.2,0.5 rad)，真值约 (-2,-0.5,0)。转两圈后重新收敛。[原始记录](submission/data/lab06_relocalization.csv)。
 
 AMCL 用激光扫描与地图的一致性给粒子赋权、重采样淘汰低权重粒子。更多粒子增加假设覆盖，也增加算力需求；本次未独立测 CPU 占用，五点数据不证明粒子越多一定越准确。
+
+<a id="lab-07"></a>
 
 ## Lab 07 · 多目标自主导航
 
@@ -184,6 +175,8 @@ GIF 为实际截图连续帧，只覆盖部分导航过程；全四目标的状�
 
 全局规划器选择通向目标的路径；局部控制器结合附近障碍生成速度。路径不可行、长时间不前进或控制失败时，可触发清图、旋转、后退等恢复。
 
+<a id="lab-08"></a>
+
 ## Lab 08 · 导航调参评估
 
 固定同张地图、起点 (-2,-0.5,0)、四航点与仿真时钟；每轮复位真实机器人并重设 AMCL 初值。A 的 DWB max_vel_x=0.20，B=0.30 m/s（+50%）；其余相同，包括 max_speed_xy=0.30、速度平滑器上限 0.40 m/s。A 为本作业自选基线，**不是宣称原厂默认值为 0.20**。
@@ -203,6 +196,8 @@ GIF 为实际截图连续帧，只覆盖部分导航过程；全四目标的状�
 1. 对比同一套 DWB 参数中的 0.20 与 0.30 m/s；运行时参数服务均检查 successful 响应。
 2. 两组均 100% 到达，B 的平均用时从 {nav[0]['mean']:.3f} s 降到 {nav[1]['mean']:.3f} s，减少 {(nav[0]['mean']-nav[1]['mean'])/nav[0]['mean']*100:.1f}%，仍存在轮间波动。
 3. B 的 P95 从 17.055 s 升到 19.395 s，说明平均更快但长尾更差。巡检优先稳定时选 A，若优先平均效率可选 B。尚未独立量化碰撞率，不把到达率写成避障安全率。
+
+<a id="lab-09"></a>
 
 ## Lab 09 · 视觉与相机模型
 
@@ -229,6 +224,8 @@ fx={ci['k'][0]:.3f}、fy={ci['k'][4]:.3f} 为像素焦距，cx={ci['k'][2]}、cy
 
 ![角点覆盖与逐张误差](submission/lab09-calibration/quality.png)
 
+<a id="lab-10"></a>
+
 ## Lab 10 · YOLO 目标检测
 
 修复 Humble 边框中心字段为 BoundingBox2D.center.position.x/y，使用传感器 QoS，并保留标注图原消息头。[感知源码](src/course_ugv/course_ugv/perception.py)。
@@ -252,16 +249,15 @@ n 模型的三个阈值在本图检出数相同，不能据此宣称降低阈值
 
 [对比源码](tools/labs/yolo_case.py) · [n/0.3](submission/data/lab10_yolov8n_0.3.json) · [n/0.5](submission/data/lab10_yolov8n_0.5.json) · [n/0.7](submission/data/lab10_yolov8n_0.7.json) · [s/0.5](submission/data/lab10_yolov8s_0.5.json)。
 
-## 重跑与上传
-
-详见 [重跑说明](tools/labs/README.md)。截图、图表和 CSV 均为相对路径，上传 GitHub 请保持目录结构。虚拟环境、构建目录和模型权重已忽略。原有 sim.launch.py 与 sim.rviz 用户修改保留。
-
-本报告保留真实未完成项：手动遥控/旧建图过程未伪造重录，导航 GIF 为过程片段而非全程。
 """
-readme = ROOT/'README.md'
-marker = '## 实验 01–10' + chr(10)
-existing = readme.read_text()
-if marker in existing:
-    s = existing.split(marker,1)[0]+marker+s.split(chr(10),1)[1]
-readme.write_text(s)
+# Refresh only the generated sections. The index and Labs 11–16 are maintained separately.
+readme = ROOT / 'README.md'
+existing = readme.read_text(encoding='utf-8')
+start = '<a id="lab-01"></a>'
+end = '<a id="lab-11"></a>'
+if existing.count(start) != 1 or existing.count(end) != 1:
+    raise ValueError("Missing or duplicate README section anchors for Labs 01 and 11")
+left = existing.index(start)
+right = existing.index(end, left)
+readme.write_text(existing[:left] + s + existing[right:], encoding='utf-8')
 print(json.dumps({'localization':loc,'navigation':nav},indent=2))
