@@ -16,6 +16,7 @@ setup(
         (os.path.join('share', package_name, 'config'), glob('config/*.yaml'),),
         (os.path.join('share', package_name, 'worlds'), glob('worlds/*')),
         (os.path.join('share', package_name, 'rviz'), glob('rviz/*.rviz')),
+        (os.path.join('share', package_name, 'maps'), glob('maps/*')),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -26,6 +27,9 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'color_perception = course_ugv.color_perception:main',
+            'bt_park = course_ugv.bt_park:main',
+            'detector_tracker = course_ugv.detector_tracker:main',
             'perception = course_ugv.perception:main',
             'patrol_system = course_ugv.patrol_system:main',
             'bt_patrol = course_ugv.bt_patrol:main',

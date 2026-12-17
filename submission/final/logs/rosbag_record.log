@@ -1,0 +1,16 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797316803.867160358] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1797316803.885986485] [rosbag2_storage]: Opened database '/home/kiki/ai-unmanned-systems-course/submission/final/data/camera_sequence/camera_sequence_0.db3' for READ_WRITE.
+[INFO] [1797316803.900132226] [rosbag2_recorder]: Listening for topics...
+[INFO] [1797316803.902096099] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1797316803.921006169] [rosbag2_recorder]: Subscribed to topic '/tracks'
+[INFO] [1797316803.937167984] [rosbag2_recorder]: Subscribed to topic '/detections'
+[INFO] [1797316803.938277254] [rosbag2_recorder]: Recording...
+[INFO] [1797316804.075041400] [rosbag2_recorder]: Subscribed to topic '/camera/image_raw'
+[INFO] [1797316804.111829633] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1797316805.156470969] [rosbag2_recorder]: Subscribed to topic '/report'
+[INFO] [1797316805.159930653] [rosbag2_recorder]: Subscribed to topic '/patrol/events'
+[INFO] [1797316805.159968965] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1797316837.874308113] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1797316837.875270782] [rosbag2_compression]: Compressing file: /home/kiki/ai-unmanned-systems-course/submission/final/data/camera_sequence/camera_sequence_0.db3
+[INFO] [1797316841.751717672] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1797316841.751952251] [rosbag2_recorder]: Recording stopped

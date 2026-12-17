@@ -1,0 +1,13 @@
+{
+  "frames": 27,
+  "positive_frames": 5,
+  "raw_detection_recall": 1.0,
+  "confirmed_track_recall": 0.2,
+  "false_positive_frame_rate": 0.0,
+  "TP": 1,
+  "FP": 0,
+  "TN": 22,
+  "FN": 4,
+  "annotation": "paired_manual_labels.json",
+  "mAP": "not computed: interval/class labels have no ground-truth bounding boxes"
+}

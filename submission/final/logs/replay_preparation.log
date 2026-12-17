@@ -1,0 +1,4 @@
+[INFO] [1797317569.176701372] [rosbag2_compression]: Decompressing /home/kiki/ai-unmanned-systems-course/submission/final/data/camera_sequence/camera_sequence_0.db3.zstd
+[INFO] [1797317571.649001078] [rosbag2_storage]: Opened database '/home/kiki/ai-unmanned-systems-course/submission/final/data/camera_sequence/camera_sequence_0.db3' for READ_ONLY.
+[INFO] [1797317571.695747294] [rosbag2_storage]: Opened database '/home/kiki/ai-unmanned-systems-course/submission/final/data/replay_sample/replay_sample_0.db3' for READ_WRITE.
+Exact paired frames: 27

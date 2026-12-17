@@ -1,0 +1,25 @@
+[INFO] [1797316923.463530897] [patrol_system]: {"stamp": 701.7, "event": "perception_offline_patrol_only", "state": "IDLE", "waypoint": 0}
+[INFO] [1797316924.435127255] [patrol_system]: {"stamp": 702.7, "event": "perception_restored", "state": "IDLE", "waypoint": 0}
+[INFO] [1797316924.436825931] [patrol_system]: {"stamp": 702.7, "event": "goal_sent", "state": "PATROL", "waypoint": 0, "target": [-2.0, 0.55, 0.0]}
+[INFO] [1797316932.549258715] [patrol_system]: {"stamp": 710.7, "event": "goal_result", "state": "PATROL", "waypoint": 0, "status": 4, "elapsed": 8.0}
+[INFO] [1797316932.571238008] [patrol_system]: {"stamp": 710.8, "event": "goal_sent", "state": "PATROL", "waypoint": 1, "target": [-0.55, 0.55, 0.0]}
+[INFO] [1797316940.184344881] [patrol_system]: {"stamp": 718.3, "event": "goal_result", "state": "PATROL", "waypoint": 1, "status": 4, "elapsed": 7.5}
+[INFO] [1797316940.189112015] [patrol_system]: {"stamp": 718.4, "event": "goal_sent", "state": "PATROL", "waypoint": 2, "target": [-0.55, -0.55, 0.0]}
+[INFO] [1797316942.697384246] [patrol_system]: {"stamp": 720.9, "event": "cancel_for_anomaly", "state": "CANCELING", "waypoint": 2}
+[INFO] [1797316942.715013392] [patrol_system]: {"stamp": 720.9, "event": "goal_result", "state": "CANCELING", "waypoint": 2, "status": 5, "elapsed": 2.5}
+[INFO] [1797316942.715627674] [patrol_system]: {"stamp": 720.9, "event": "report_published", "state": "CANCELING", "waypoint": 2, "payload": {"stamp": 720.9, "detection_stamp": 720.805, "classes": ["blue_target"], "track_ids": [14], "robot_x": -0.442556464254447, "robot_y": 0.24765428667897532, "robot_yaw": -1.6844086289197797, "waypoint_index": 2, "mode": "patrol_system"}}
+[INFO] [1797316942.716044115] [patrol_system]: {"stamp": 720.9, "event": "reaction_started", "state": "REACT", "waypoint": 2}
+[INFO] [1797316945.704234963] [patrol_system]: {"stamp": 723.9, "event": "reaction_finished", "state": "IDLE", "waypoint": 2}
+[INFO] [1797316945.705049280] [patrol_system]: {"stamp": 723.9, "event": "goal_sent", "state": "PATROL", "waypoint": 2, "target": [-0.55, -0.55, 0.0]}
+[INFO] [1797316952.878050694] [patrol_system]: {"stamp": 731.0, "event": "goal_result", "state": "PATROL", "waypoint": 2, "status": 4, "elapsed": 7.100000000000023}
+[INFO] [1797316952.914589262] [patrol_system]: {"stamp": 731.1, "event": "goal_sent", "state": "PATROL", "waypoint": 3, "target": [-2.0, -0.5, 0.0]}
+[INFO] [1797316966.538954902] [patrol_system]: {"stamp": 744.7, "event": "cancel_for_anomaly", "state": "CANCELING", "waypoint": 3}
+[INFO] [1797316966.568700738] [patrol_system]: {"stamp": 744.7, "event": "goal_result", "state": "CANCELING", "waypoint": 3, "status": 5, "elapsed": 13.600000000000023}
+[INFO] [1797316966.569321963] [patrol_system]: {"stamp": 744.7, "event": "report_published", "state": "CANCELING", "waypoint": 3, "payload": {"stamp": 744.7, "detection_stamp": 744.638, "classes": ["blue_target"], "track_ids": [17], "robot_x": -1.8172174737224833, "robot_y": -0.5441250331312796, "robot_yaw": 0.5803756349951023, "waypoint_index": 3, "mode": "patrol_system"}}
+[INFO] [1797316966.569714659] [patrol_system]: {"stamp": 744.7, "event": "reaction_started", "state": "REACT", "waypoint": 3}
+[INFO] [1797316969.544206589] [patrol_system]: {"stamp": 747.7, "event": "reaction_finished", "state": "IDLE", "waypoint": 3}
+[INFO] [1797316969.545039992] [patrol_system]: {"stamp": 747.7, "event": "goal_sent", "state": "PATROL", "waypoint": 3, "target": [-2.0, -0.5, 0.0]}
+[INFO] [1797316970.697464344] [patrol_system]: {"stamp": 748.8, "event": "goal_result", "state": "PATROL", "waypoint": 3, "status": 4, "elapsed": 1.099999999999909}
+[INFO] [1797316970.745264447] [patrol_system]: {"stamp": 748.9, "event": "goal_sent", "state": "RETURN", "waypoint": 4, "target": [-2.0, -0.5, 0.0]}
+[INFO] [1797316970.797862784] [patrol_system]: {"stamp": 748.9, "event": "goal_result", "state": "RETURN", "waypoint": 4, "status": 4, "elapsed": 0.0}
+[INFO] [1797316970.798448563] [patrol_system]: {"stamp": 748.9, "event": "mission_done", "state": "DONE", "waypoint": 4, "reports": 2, "home_reached": true}

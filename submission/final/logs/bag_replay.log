@@ -1,0 +1,3 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797318039.407684690] [rosbag2_storage]: Opened database '/home/kiki/ai-unmanned-systems-course/submission/final/data/replay_sample/replay_sample_0.db3' for READ_ONLY.
+[INFO] [1797318039.407986140] [rosbag2_player]: Set rate to 2
+[INFO] [1797318039.420391240] [rosbag2_storage]: Opened database '/home/kiki/ai-unmanned-systems-course/submission/final/data/replay_sample/replay_sample_0.db3' for READ_ONLY.

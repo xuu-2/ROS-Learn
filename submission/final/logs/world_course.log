@@ -1,0 +1,17 @@
+[INFO] [launch]: All log files can be found below /home/kiki/.ros/log/2026-12-15-14-58-30-554258-Monkey-7584
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [7585]
+[gzserver-1] [INFO] [1797317914.141241557] [turtlebot3_imu]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[gzserver-1] [INFO] [1797317914.966909397] [camera_driver]: Publishing camera info to [/camera/camera_info]
+[gzserver-1] [INFO] [1797317914.990128715] [gazebo.truth]: Publishing states of gazebo models at [/gazebo/model_states]
+[gzserver-1] [INFO] [1797317914.990544276] [gazebo.truth]: Publishing states of gazebo links at [/gazebo/link_states]
+[gzserver-1] [INFO] [1797317915.018859445] [turtlebot3_diff_drive]: Wheel pair 1 separation set to [0.287000m]
+[gzserver-1] [INFO] [1797317915.018928354] [turtlebot3_diff_drive]: Wheel pair 1 diameter set to [0.066000m]
+[gzserver-1] [INFO] [1797317915.022487711] [turtlebot3_diff_drive]: Subscribed to [/cmd_vel]
+[gzserver-1] [INFO] [1797317915.026047303] [turtlebot3_diff_drive]: Advertise odometry on [/odom]
+[gzserver-1] [INFO] [1797317915.032662675] [turtlebot3_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+[gzserver-1] [INFO] [1797317915.045371981] [turtlebot3_joint_state]: Going to publish joint [wheel_left_joint]
+[gzserver-1] [INFO] [1797317915.045439157] [turtlebot3_joint_state]: Going to publish joint [wheel_right_joint]
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[INFO] [gzserver-1]: process has finished cleanly [pid 7585]

@@ -1,0 +1,26 @@
+[INFO] [1797316804.529547961] [patrol_system]: {"stamp": 0.0, "event": "stale_detection_rejected", "state": "IDLE", "waypoint": 0, "age": -583.338}
+[INFO] [1797316804.874444419] [patrol_system]: {"stamp": 583.7, "event": "perception_offline_patrol_only", "state": "IDLE", "waypoint": 0}
+[INFO] [1797316804.875652514] [patrol_system]: {"stamp": 583.7, "event": "goal_sent", "state": "PATROL", "waypoint": 0, "target": [-2.0, 0.55, 0.0]}
+[INFO] [1797316804.973770771] [patrol_system]: {"stamp": 583.8, "event": "perception_restored", "state": "PATROL", "waypoint": 0}
+[INFO] [1797316814.189483857] [patrol_system]: {"stamp": 592.9, "event": "goal_result", "state": "PATROL", "waypoint": 0, "status": 4, "elapsed": 9.199999999999932}
+[INFO] [1797316814.262341914] [patrol_system]: {"stamp": 593.0, "event": "goal_sent", "state": "PATROL", "waypoint": 1, "target": [-0.55, 0.55, 0.0]}
+[INFO] [1797316814.663748061] [patrol_system]: {"stamp": 593.4, "event": "cancel_for_anomaly", "state": "CANCELING", "waypoint": 1}
+[INFO] [1797316814.687211167] [patrol_system]: {"stamp": 593.4, "event": "goal_result", "state": "CANCELING", "waypoint": 1, "status": 5, "elapsed": 0.39999999999997726}
+[INFO] [1797316814.687771077] [patrol_system]: {"stamp": 593.4, "event": "report_published", "state": "CANCELING", "waypoint": 1, "payload": {"stamp": 593.4, "detection_stamp": 593.371, "classes": ["blue_target"], "track_ids": [0], "robot_x": -1.9638198615607596, "robot_y": 0.47663246318280095, "robot_yaw": -0.2370684790895362, "waypoint_index": 1, "mode": "patrol_system"}}
+[INFO] [1797316814.688190754] [patrol_system]: {"stamp": 593.4, "event": "reaction_started", "state": "REACT", "waypoint": 1}
+[INFO] [1797316817.674144910] [patrol_system]: {"stamp": 596.4, "event": "reaction_finished", "state": "IDLE", "waypoint": 1}
+[INFO] [1797316817.674876091] [patrol_system]: {"stamp": 596.4, "event": "goal_sent", "state": "PATROL", "waypoint": 1, "target": [-0.55, 0.55, 0.0]}
+[INFO] [1797316823.782675236] [patrol_system]: {"stamp": 602.4, "event": "goal_result", "state": "PATROL", "waypoint": 1, "status": 4, "elapsed": 6.0}
+[INFO] [1797316823.797573862] [patrol_system]: {"stamp": 602.5, "event": "goal_sent", "state": "PATROL", "waypoint": 2, "target": [-0.55, -0.55, 0.0]}
+[INFO] [1797316832.209752616] [patrol_system]: {"stamp": 610.8, "event": "goal_result", "state": "PATROL", "waypoint": 2, "status": 4, "elapsed": 8.299999999999955}
+[INFO] [1797316832.241245092] [patrol_system]: {"stamp": 610.9, "event": "goal_sent", "state": "PATROL", "waypoint": 3, "target": [-2.0, -0.5, 0.0]}
+[INFO] [1797316845.595358213] [patrol_system]: {"stamp": 624.2, "event": "cancel_for_anomaly", "state": "CANCELING", "waypoint": 3}
+[INFO] [1797316845.615598776] [patrol_system]: {"stamp": 624.2, "event": "goal_result", "state": "CANCELING", "waypoint": 3, "status": 5, "elapsed": 13.300000000000068}
+[INFO] [1797316845.616077865] [patrol_system]: {"stamp": 624.2, "event": "report_published", "state": "CANCELING", "waypoint": 3, "payload": {"stamp": 624.2, "detection_stamp": 624.105, "classes": ["blue_target"], "track_ids": [5], "robot_x": -1.7681468332081227, "robot_y": -0.5284748092995006, "robot_yaw": 0.7042093990675549, "waypoint_index": 3, "mode": "patrol_system"}}
+[INFO] [1797316845.616550822] [patrol_system]: {"stamp": 624.2, "event": "reaction_started", "state": "REACT", "waypoint": 3}
+[INFO] [1797316848.605067417] [patrol_system]: {"stamp": 627.2, "event": "reaction_finished", "state": "IDLE", "waypoint": 3}
+[INFO] [1797316848.606060039] [patrol_system]: {"stamp": 627.2, "event": "goal_sent", "state": "PATROL", "waypoint": 3, "target": [-2.0, -0.5, 0.0]}
+[INFO] [1797316854.879428372] [patrol_system]: {"stamp": 633.4, "event": "goal_result", "state": "PATROL", "waypoint": 3, "status": 4, "elapsed": 6.199999999999932}
+[INFO] [1797316854.932929537] [patrol_system]: {"stamp": 633.5, "event": "goal_sent", "state": "RETURN", "waypoint": 4, "target": [-2.0, -0.5, 0.0]}
+[INFO] [1797316854.995809058] [patrol_system]: {"stamp": 633.5, "event": "goal_result", "state": "RETURN", "waypoint": 4, "status": 4, "elapsed": 0.0}
+[INFO] [1797316854.996430744] [patrol_system]: {"stamp": 633.5, "event": "mission_done", "state": "DONE", "waypoint": 4, "reports": 2, "home_reached": true}

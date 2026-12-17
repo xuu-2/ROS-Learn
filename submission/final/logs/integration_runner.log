@@ -1,0 +1,10 @@
+{'name': 'fsm_stable_1', 'tracking': True, 'elapsed_sim_s': 51.200000000000045, 'done': True}
+{'name': 'fsm_stable_2', 'tracking': True, 'elapsed_sim_s': 58.19999999999993, 'done': True}
+{'name': 'fsm_stable_3', 'tracking': True, 'elapsed_sim_s': 47.799999999999955, 'done': True}
+{'name': 'fsm_raw_1', 'tracking': False, 'elapsed_sim_s': 57.5, 'done': True}
+{'name': 'fsm_raw_2', 'tracking': False, 'elapsed_sim_s': 47.700000000000045, 'done': True}
+{'name': 'fsm_raw_3', 'tracking': False, 'elapsed_sim_s': 69.70000000000005, 'done': True}
+Traceback (most recent call last):
+  File "/home/kiki/ai-unmanned-systems-course/tools/labs/run_final_integration.py", line 97, in <module>
+    stop(vision);killed=True;n.event_pub.publish(String(data=json.dumps({'stamp':n.now(),'event':'INJECT_detector_process_killed','state':'TEST','waypoint':-1})))
+AttributeError: 'Monitor' object has no attribute 'event_pub'

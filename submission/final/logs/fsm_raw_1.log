@@ -1,0 +1,25 @@
+[INFO] [1797316976.256738375] [patrol_system]: {"stamp": 754.3, "event": "perception_offline_patrol_only", "state": "IDLE", "waypoint": 0}
+[INFO] [1797316976.257597526] [patrol_system]: {"stamp": 754.3, "event": "goal_sent", "state": "PATROL", "waypoint": 0, "target": [-2.0, 0.55, 0.0]}
+[INFO] [1797316976.526770664] [patrol_system]: {"stamp": 754.6, "event": "perception_restored", "state": "PATROL", "waypoint": 0}
+[INFO] [1797316986.721286489] [patrol_system]: {"stamp": 764.7, "event": "goal_result", "state": "PATROL", "waypoint": 0, "status": 4, "elapsed": 10.400000000000091}
+[INFO] [1797316986.766020479] [patrol_system]: {"stamp": 764.8, "event": "goal_sent", "state": "PATROL", "waypoint": 1, "target": [-0.55, 0.55, 0.0]}
+[INFO] [1797316993.829176895] [patrol_system]: {"stamp": 771.8, "event": "goal_result", "state": "PATROL", "waypoint": 1, "status": 4, "elapsed": 7.0}
+[INFO] [1797316993.896000522] [patrol_system]: {"stamp": 771.9, "event": "goal_sent", "state": "PATROL", "waypoint": 2, "target": [-0.55, -0.55, 0.0]}
+[INFO] [1797316996.335958948] [patrol_system]: {"stamp": 774.3, "event": "cancel_for_anomaly", "state": "CANCELING", "waypoint": 2}
+[INFO] [1797316996.361781980] [patrol_system]: {"stamp": 774.3, "event": "goal_result", "state": "CANCELING", "waypoint": 2, "status": 5, "elapsed": 2.3999999999999773}
+[INFO] [1797316996.362492553] [patrol_system]: {"stamp": 774.3, "event": "report_published", "state": "CANCELING", "waypoint": 2, "payload": {"stamp": 774.3, "detection_stamp": 774.206, "classes": ["blue_target"], "track_ids": [null], "robot_x": -0.740221687482259, "robot_y": 0.5287425629773194, "robot_yaw": -0.23957916023778403, "waypoint_index": 2, "mode": "patrol_system"}}
+[INFO] [1797316996.363008470] [patrol_system]: {"stamp": 774.3, "event": "reaction_started", "state": "REACT", "waypoint": 2}
+[INFO] [1797316999.357808479] [patrol_system]: {"stamp": 777.3, "event": "reaction_finished", "state": "IDLE", "waypoint": 2}
+[INFO] [1797316999.358525443] [patrol_system]: {"stamp": 777.3, "event": "goal_sent", "state": "PATROL", "waypoint": 2, "target": [-0.55, -0.55, 0.0]}
+[INFO] [1797317015.200734794] [patrol_system]: {"stamp": 793.0, "event": "goal_result", "state": "PATROL", "waypoint": 2, "status": 4, "elapsed": 15.700000000000045}
+[INFO] [1797317015.209726107] [patrol_system]: {"stamp": 793.1, "event": "goal_sent", "state": "PATROL", "waypoint": 3, "target": [-2.0, -0.5, 0.0]}
+[INFO] [1797317018.316646525] [patrol_system]: {"stamp": 796.2, "event": "cancel_for_anomaly", "state": "CANCELING", "waypoint": 3}
+[INFO] [1797317018.334964643] [patrol_system]: {"stamp": 796.2, "event": "goal_result", "state": "CANCELING", "waypoint": 3, "status": 5, "elapsed": 3.1000000000000227}
+[INFO] [1797317018.335608761] [patrol_system]: {"stamp": 796.2, "event": "report_published", "state": "CANCELING", "waypoint": 3, "payload": {"stamp": 796.2, "detection_stamp": 796.139, "classes": ["blue_target"], "track_ids": [null], "robot_x": -0.6336577590504803, "robot_y": -0.6122615961846164, "robot_yaw": -2.717321575944742, "waypoint_index": 3, "mode": "patrol_system"}}
+[INFO] [1797317018.336049447] [patrol_system]: {"stamp": 796.2, "event": "reaction_started", "state": "REACT", "waypoint": 3}
+[INFO] [1797317021.325913993] [patrol_system]: {"stamp": 799.2, "event": "reaction_finished", "state": "IDLE", "waypoint": 3}
+[INFO] [1797317021.326841463] [patrol_system]: {"stamp": 799.2, "event": "goal_sent", "state": "PATROL", "waypoint": 3, "target": [-2.0, -0.5, 0.0]}
+[INFO] [1797317033.280067786] [patrol_system]: {"stamp": 811.1, "event": "goal_result", "state": "PATROL", "waypoint": 3, "status": 4, "elapsed": 11.899999999999977}
+[INFO] [1797317033.365763913] [patrol_system]: {"stamp": 811.2, "event": "goal_sent", "state": "RETURN", "waypoint": 4, "target": [-2.0, -0.5, 0.0]}
+[INFO] [1797317033.420551953] [patrol_system]: {"stamp": 811.2, "event": "goal_result", "state": "RETURN", "waypoint": 4, "status": 4, "elapsed": 0.0}
+[INFO] [1797317033.421020612] [patrol_system]: {"stamp": 811.2, "event": "mission_done", "state": "DONE", "waypoint": 4, "reports": 2, "home_reached": true}

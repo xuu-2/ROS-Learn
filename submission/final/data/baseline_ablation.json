@@ -1,0 +1,22 @@
+[
+  {
+    "group": "fsm_stable",
+    "rounds": 3,
+    "reached": 12,
+    "total": 12,
+    "mean_s": 12.624999999999991,
+    "p95_s": 21.34500000000005,
+    "mission_mean_s": 52.39999999999998,
+    "reports": 7
+  },
+  {
+    "group": "fsm_raw",
+    "rounds": 3,
+    "reached": 12,
+    "total": 12,
+    "mean_s": 14.041666666666705,
+    "p95_s": 24.34000000000004,
+    "mission_mean_s": 58.30000000000003,
+    "reports": 8
+  }
+]

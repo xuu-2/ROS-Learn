@@ -1,0 +1,74 @@
+[
+  {
+    "run": "fsm_stable_1",
+    "reached": 4,
+    "total": 4,
+    "done": true,
+    "mission_sim_s": 51.200000000000045,
+    "reports": 2,
+    "report_age_mean_s": 0.06200000000001182
+  },
+  {
+    "run": "fsm_stable_2",
+    "reached": 4,
+    "total": 4,
+    "done": true,
+    "mission_sim_s": 58.19999999999993,
+    "reports": 3,
+    "report_age_mean_s": 0.05066666666664332
+  },
+  {
+    "run": "fsm_stable_3",
+    "reached": 4,
+    "total": 4,
+    "done": true,
+    "mission_sim_s": 47.799999999999955,
+    "reports": 2,
+    "report_age_mean_s": 0.07850000000001955
+  },
+  {
+    "run": "fsm_raw_1",
+    "reached": 4,
+    "total": 4,
+    "done": true,
+    "mission_sim_s": 57.5,
+    "reports": 2,
+    "report_age_mean_s": 0.07749999999998636
+  },
+  {
+    "run": "fsm_raw_2",
+    "reached": 4,
+    "total": 4,
+    "done": true,
+    "mission_sim_s": 47.700000000000045,
+    "reports": 2,
+    "report_age_mean_s": 0.05649999999997135
+  },
+  {
+    "run": "fsm_raw_3",
+    "reached": 4,
+    "total": 4,
+    "done": true,
+    "mission_sim_s": 69.70000000000005,
+    "reports": 4,
+    "report_age_mean_s": 0.048499999999989996
+  },
+  {
+    "run": "bt_stable_1",
+    "reached": 4,
+    "total": 4,
+    "done": true,
+    "mission_sim_s": 57.59999999999991,
+    "reports": 2,
+    "report_age_mean_s": 0.10099999999999909
+  },
+  {
+    "run": "fsm_enhanced_1",
+    "reached": 4,
+    "total": 4,
+    "done": true,
+    "mission_sim_s": 59.80000000000018,
+    "reports": 2,
+    "report_age_mean_s": 0.029500000000098225
+  }
+]

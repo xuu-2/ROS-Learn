@@ -1,0 +1,4 @@
+stamp,classes,scores,robot_x,robot_y,robot_yaw,loop,waypoint_index
+4.1,blue_target,,-2.0,-0.5,0.0,,0
+26.4,blue_target,,-0.41315924238245183,0.4043354426059466,-1.4034152863706681,,2
+50.5,blue_target,,-1.7825099568371823,-0.5359263961712326,-0.5688096371591828,,3

@@ -1,0 +1,26 @@
+[
+  {
+    "world": "course",
+    "sensor_messages": {
+      "odom": 14,
+      "models": 4,
+      "scan": 2,
+      "camera": 2
+    },
+    "robot_present": true,
+    "load_wall_s": 5.267556334991241,
+    "passed": true
+  },
+  {
+    "world": "park",
+    "sensor_messages": {
+      "odom": 11,
+      "models": 4,
+      "scan": 2,
+      "camera": 3
+    },
+    "robot_present": true,
+    "load_wall_s": 3.9308895480062347,
+    "passed": true
+  }
+]

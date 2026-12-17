@@ -1,0 +1,724 @@
+[
+  {
+    "stamp": 582.971,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 583.106,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 583.338,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 583.705,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 584.038,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 584.271,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 584.505,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 584.705,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 584.906,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 585.171,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 585.606,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 585.839,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 586.305,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 586.505,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 587.206,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 587.439,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 587.671,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 587.872,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 588.071,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 588.338,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 588.605,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 589.038,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 589.406,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 589.638,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 590.006,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 590.206,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 590.505,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 590.838,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 591.105,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 591.305,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 591.505,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 591.738,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 591.971,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 592.205,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 592.438,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 592.771,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 0,
+        "hits": 1,
+        "lost": 0,
+        "cx": 628.0,
+        "cy": 144.0,
+        "width": 24.0,
+        "height": 288.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "stamp": 593.172,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 0,
+        "hits": 2,
+        "lost": 0,
+        "cx": 582.0,
+        "cy": 142.5,
+        "width": 116.0,
+        "height": 285.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "stamp": 593.371,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 0,
+        "hits": 3,
+        "lost": 0,
+        "cx": 603.0,
+        "cy": 144.0,
+        "width": 74.0,
+        "height": 288.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "stamp": 593.605,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 593.838,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 594.171,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 594.471,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 594.671,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 594.971,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 595.206,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 595.405,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 595.671,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 595.906,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 596.472,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 596.705,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 596.906,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 597.138,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 597.372,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 597.605,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 598.038,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 598.338,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 598.571,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 598.838,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 599.138,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 599.338,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 599.538,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 599.805,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 600.071,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 600.272,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 600.506,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 600.706,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 600.905,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 601.238,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 601.607,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 601.838,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 602.071,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 602.439,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 602.871,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 603.271,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 603.538,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 603.805,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 604.338,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 1,
+        "lost": 0,
+        "cx": 562.5,
+        "cy": 163.5,
+        "width": 155.0,
+        "height": 327.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "stamp": 604.572,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 2,
+        "lost": 0,
+        "cx": 485.5,
+        "cy": 163.0,
+        "width": 267.0,
+        "height": 326.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "stamp": 604.939,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 2,
+        "hits": 1,
+        "lost": 0,
+        "cx": 263.0,
+        "cy": 169.5,
+        "width": 268.0,
+        "height": 339.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "stamp": 605.84,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 1,
+        "lost": 0,
+        "cx": 438.0,
+        "cy": 191.5,
+        "width": 366.0,
+        "height": 383.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "stamp": 606.205,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 2,
+        "lost": 0,
+        "cx": 498.0,
+        "cy": 211.0,
+        "width": 284.0,
+        "height": 422.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "stamp": 606.638,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 3,
+        "lost": 0,
+        "cx": 553.5,
+        "cy": 240.0,
+        "width": 173.0,
+        "height": 480.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "stamp": 606.871,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 4,
+        "lost": 0,
+        "cx": 575.0,
+        "cy": 232.5,
+        "width": 130.0,
+        "height": 465.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "stamp": 607.171,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 5,
+        "lost": 0,
+        "cx": 609.0,
+        "cy": 206.5,
+        "width": 62.0,
+        "height": 413.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "stamp": 607.506,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 607.771,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 608.038,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 608.471,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 609.372,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 609.638,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 609.972,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 610.205,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 610.472,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 611.038,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 611.338,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 611.672,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 612.005,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 612.505,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 612.838,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 3,
+        "hits": 1,
+        "lost": 0,
+        "cx": 580.0,
+        "cy": 240.0,
+        "width": 120.0,
+        "height": 480.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "stamp": 613.439,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 4,
+        "hits": 1,
+        "lost": 0,
+        "cx": 365.0,
+        "cy": 240.0,
+        "width": 550.0,
+        "height": 480.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "stamp": 613.738,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": [
+      {
+        "id": 4,
+        "hits": 2,
+        "lost": 0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640.0,
+        "height": 480.0,
+        "class": "blue_target",
+        "score": 1.0,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "stamp": 614.239,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 614.772,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 615.106,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 615.472,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 615.705,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 615.938,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  },
+  {
+    "stamp": 616.306,
+    "frame_id": "camera_rgb_optical_frame",
+    "tracks": []
+  }
+]

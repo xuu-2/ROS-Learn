@@ -29,7 +29,17 @@ record('Local Markdown links',not broken,str(broken))
 mapv=yaml.safe_load((ROOT/'maps/map.yaml').read_text());record('Portable map metadata',(ROOT/'maps'/mapv['image']).is_file() and not Path(mapv['image']).is_absolute())
 record('Service result', 'sum=7' in (ROOT/'submission/logs/lab02_service.log').read_text())
 record('Full action result','SUCCEEDED' in (ROOT/'submission/logs/lab02_action.log').read_text())
-record('Real calibration honestly pending','待补' in (ROOT/'README.md').read_text())
+calibration = ROOT / 'submission/lab09-calibration'
+res = json.loads((calibration/'result.json').read_text())
+cam = yaml.safe_load((calibration/'camera.yaml').read_text())
+obs = json.loads((calibration/'observations.json').read_text())
+record('Real camera: ROS parameters match the measured calibration',
+       [cam['image_width'],cam['image_height']] == res['resolution'] == obs['size']
+       and cam['camera_matrix']['data'] == [v for row in res['K'] for v in row]
+       and cam['distortion_coefficients']['data'] == res['D']
+       and len(obs['samples']) == res['views'] == len(res['per_view_rms_px'])
+       and sum(len(v['pixels']) for v in obs['samples']) == res['corner_count']
+       and math.isclose(math.sqrt(sum(len(v['pixels'])*e**2 for v,e in zip(obs['samples'],res['per_view_rms_px'])) / res['corner_count']), res['rms_px'], rel_tol=1e-6))
 (ROOT/'submission/validation.json').write_text(json.dumps(checks,ensure_ascii=False,indent=2))
 print(json.dumps(checks,ensure_ascii=False,indent=2))
 assert all(c['passed'] for c in checks)

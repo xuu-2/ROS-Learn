@@ -1,0 +1,7 @@
+{
+  "original_duration_wall_s": 33.799057421,
+  "paired_frames": 27,
+  "original_camera": "full camera image stream in local-only camera_sequence",
+  "portable_bag": "replay_sample: original raw image at ~1 Hz plus complete detections/tracks/events/odom/reports",
+  "pairing": "exact original camera header stamp, no nearest-frame substitution"
+}

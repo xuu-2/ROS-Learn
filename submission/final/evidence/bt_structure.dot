@@ -1,0 +1,23 @@
+digraph pastafarianism {
+ordering=out;
+graph [fontname="times-roman"];
+node [fontname="times-roman"];
+edge [fontname="times-roman"];
+Inspection [fillcolor=cyan, fontcolor=black, fontsize=9, label=Inspection, shape=octagon, style=filled];
+"Anomaly priority" [fillcolor=orange, fontcolor=black, fontsize=9, label="Ⓜ Anomaly priority", shape=box, style=filled];
+Inspection -> "Anomaly priority";
+IsAnomalyDetected [fillcolor=gray, fontcolor=black, fontsize=9, label=IsAnomalyDetected, shape=ellipse, style=filled];
+"Anomaly priority" -> IsAnomalyDetected;
+"Cancel and Report" [fillcolor=gray, fontcolor=black, fontsize=9, label="Cancel and Report", shape=ellipse, style=filled];
+"Anomaly priority" -> "Cancel and Report";
+PauseAndResume [fillcolor=gray, fontcolor=black, fontsize=9, label=PauseAndResume, shape=ellipse, style=filled];
+"Anomaly priority" -> PauseAndResume;
+"Return home" [fillcolor=orange, fontcolor=black, fontsize=9, label="Ⓜ Return home", shape=box, style=filled];
+Inspection -> "Return home";
+AllWaypointsDone [fillcolor=gray, fontcolor=black, fontsize=9, label=AllWaypointsDone, shape=ellipse, style=filled];
+"Return home" -> AllWaypointsDone;
+GoHome [fillcolor=gray, fontcolor=black, fontsize=9, label=GoHome, shape=ellipse, style=filled];
+"Return home" -> GoHome;
+Patrol [fillcolor=gray, fontcolor=black, fontsize=9, label=Patrol, shape=ellipse, style=filled];
+Inspection -> Patrol;
+}

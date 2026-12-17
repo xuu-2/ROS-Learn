@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<sdf version="1.6"><model name="final_blue_target"><static>true</static><link name="target">
+<visual name="blue"><geometry><box><size>0.25 0.35 0.7</size></box></geometry>
+<material><ambient>0 0 1 1</ambient><diffuse>0 0 1 1</diffuse></material></visual>
+</link></model></sdf>

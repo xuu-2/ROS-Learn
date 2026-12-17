@@ -1,4 +1,27 @@
-# ROS 2 无人系统课程 · 实验 01–10 作业记录
+# ROS 2 无人系统课程 · 实验 01–16
+
+本分支收录课程实验。期末大作业题目二的代码、报告和视频在 [视觉语义导航分支](https://github.com/xuu-2/ROS-Learn/tree/project2-semantic-navigation)。
+
+[实验 01–10](#labs-01-10) · [实验 09 实拍标定](submission/lab09-calibration/README.md) · [实验 11–16](submission/final/README.md) · [复现步骤](submission/final/REPRODUCE.md)
+
+## 实验 11–16 · 仿真巡检
+
+| 实验 | 内容 | 查看材料 |
+| --- | --- | --- |
+| 11 | 多帧跟踪、类别匹配与误检分析 | [检测和跟踪对照](submission/final/evidence/paired_contact_sheet.jpg) · [复测数据](submission/final/data/camera_retest.json) |
+| 12 | 有限状态机巡检、停车上报与恢复 | [状态机](src/course_ugv/course_ugv/patrol_system.py) · [上报记录](submission/final/data/reports.csv) |
+| 13 | 行为树与项目架构练习 | [行为树](submission/final/evidence/bt_structure.png) · [巡检方案](submission/final/reports/M1_PROPOSAL.md) |
+| 14 | 感知和导航集成、目标确认策略 | [启动文件](src/course_ugv/launch/inspection.launch.py) · [八次任务记录](submission/final/data/mission_metrics.json) |
+| 15 | 三轮对照、故障测试与数据回放 | [评估报告](submission/final/reports/TECHNICAL_REPORT.md) · [量化图](submission/final/evidence/final_metrics.png) · [回放包](submission/final/data/replay_sample) |
+| 16 | 演示与答辩准备 | [4 分 26 秒巡检视频](submission/final/evidence/inspection_demo.mp4) · [讲稿](submission/final/reports/DEFENSE_SCRIPT.md) · [待确认事项](submission/final/reports/FINAL_CHECKLIST.md) |
+
+8 次巡检共完成 32 次航点导航。跟踪复测使用同一段 Gazebo 相机序列，27 个配对样本中有 5 帧包含目标。调整确认策略后，命中数从 1 帧提高到 4 帧。教师确认、课堂答辩、互评和个人反思仍需本人完成。
+
+![巡检时的仿真相机画面、轨迹和状态](submission/final/evidence/demo_fsm.jpg)
+
+<a id="labs-01-10"></a>
+
+## 实验 01–10
 
 基于 [课程原仓库](https://gitee.com/kuangyucong/ai-unmanned-systems-course/tree/master/docs/labs)。[原课程介绍](README.course.md) · [实验要求](docs/labs) · [重跑说明](tools/labs/README.md)。
 

@@ -1,0 +1,5 @@
+{
+  "duration_s": 265.6,
+  "source": "live ROS dashboard, map/world pose, real Gazebo camera, event logs; FSM and BT segments concatenated",
+  "rate": "5 frames per simulation second; not a Windows desktop recording"
+}

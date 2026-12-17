@@ -4,3 +4,6 @@ ultralytics==8.4.177
 matplotlib==3.5.1
 PyYAML>=5.4
 Pillow>=9
+
+py-trees==2.6.0
+imageio-ffmpeg==0.6.0

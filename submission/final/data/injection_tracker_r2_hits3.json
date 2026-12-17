@@ -1,0 +1,2086 @@
+[
+  {
+    "frame": 0,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 1,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 2,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 3,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 4,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 5,
+    "expected": false,
+    "detections": [
+      {
+        "cx": 400.0,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 0,
+        "hits": 1,
+        "lost": 0,
+        "cx": 400.0,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "frame": 6,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 7,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 8,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 9,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 10,
+    "expected": false,
+    "detections": [
+      {
+        "cx": 400.0,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 0,
+        "hits": 1,
+        "lost": 0,
+        "cx": 400.0,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "frame": 11,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 12,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 13,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 14,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 15,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 16,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 17,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 18,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 19,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 20,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 210.55826480282212,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 1,
+        "lost": 0,
+        "cx": 210.55826480282212,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "frame": 21,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 211.41045767607648,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 2,
+        "lost": 0,
+        "cx": 211.41045767607648,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "frame": 22,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 211.43035622587792,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 3,
+        "lost": 0,
+        "cx": 211.43035622587792,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 23,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 210.5826860289732,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 4,
+        "lost": 0,
+        "cx": 210.5826860289732,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 24,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 212.93310988567657,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 5,
+        "lost": 0,
+        "cx": 212.93310988567657,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 25,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 212.7037225927957,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 6,
+        "lost": 0,
+        "cx": 212.7037225927957,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 26,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 212.1672962063271,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 7,
+        "lost": 0,
+        "cx": 212.1672962063271,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 27,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 212.75431346364266,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 8,
+        "lost": 0,
+        "cx": 212.75431346364266,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 28,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 213.1724555920588,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 9,
+        "lost": 0,
+        "cx": 213.1724555920588,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 29,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 214.8296071399915,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 10,
+        "lost": 0,
+        "cx": 214.8296071399915,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 30,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 214.30820904037492,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 11,
+        "lost": 0,
+        "cx": 214.30820904037492,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 31,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 216.11493824880606,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 12,
+        "lost": 0,
+        "cx": 216.11493824880606,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 32,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 215.2178815408061,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 13,
+        "lost": 0,
+        "cx": 215.2178815408061,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 33,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 216.5703775797001,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 14,
+        "lost": 0,
+        "cx": 216.5703775797001,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 34,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 216.88615330438526,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 15,
+        "lost": 0,
+        "cx": 216.88615330438526,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 35,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 216.57594803194058,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 16,
+        "lost": 0,
+        "cx": 216.57594803194058,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 36,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 217.00503893354173,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 17,
+        "lost": 0,
+        "cx": 217.00503893354173,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 37,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 219.30706049191124,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 18,
+        "lost": 0,
+        "cx": 219.30706049191124,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 38,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 219.95321531337635,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 19,
+        "lost": 0,
+        "cx": 219.95321531337635,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 39,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 218.74863964507034,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 20,
+        "lost": 0,
+        "cx": 218.74863964507034,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 40,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 220.46918143357414,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 21,
+        "lost": 0,
+        "cx": 220.46918143357414,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 41,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 221.47836586494594,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 22,
+        "lost": 0,
+        "cx": 221.47836586494594,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 42,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 221.807636109318,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 23,
+        "lost": 0,
+        "cx": 221.807636109318,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 43,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 222.27007798523658,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 24,
+        "lost": 0,
+        "cx": 222.27007798523658,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 44,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 221.67528204796525,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 25,
+        "lost": 0,
+        "cx": 221.67528204796525,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 45,
+    "expected": true,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 46,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 223.43455802697454,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 1,
+        "lost": 0,
+        "cx": 223.43455802697454,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "frame": 47,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 223.49622270850816,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 2,
+        "lost": 0,
+        "cx": 223.49622270850816,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "frame": 48,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 224.8746884130573,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 3,
+        "lost": 0,
+        "cx": 224.8746884130573,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 49,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 224.90603888714662,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 4,
+        "lost": 0,
+        "cx": 224.90603888714662,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 50,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 225.68736969441193,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 5,
+        "lost": 0,
+        "cx": 225.68736969441193,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 51,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 226.21442288086158,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 6,
+        "lost": 0,
+        "cx": 226.21442288086158,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 52,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 225.77118983994643,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 7,
+        "lost": 0,
+        "cx": 225.77118983994643,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 53,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 226.92472852816297,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 8,
+        "lost": 0,
+        "cx": 226.92472852816297,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 54,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 226.18590594407522,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 9,
+        "lost": 0,
+        "cx": 226.18590594407522,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 55,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 226.91218758892205,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 10,
+        "lost": 0,
+        "cx": 226.91218758892205,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 56,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 228.87314322102523,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 11,
+        "lost": 0,
+        "cx": 228.87314322102523,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 57,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 228.30932054212673,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 12,
+        "lost": 0,
+        "cx": 228.30932054212673,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 58,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 229.3700941791416,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 13,
+        "lost": 0,
+        "cx": 229.3700941791416,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 59,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 229.65126175289546,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 14,
+        "lost": 0,
+        "cx": 229.65126175289546,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 60,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 229.5206414996721,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 15,
+        "lost": 0,
+        "cx": 229.5206414996721,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 61,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 230.67264763129805,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 16,
+        "lost": 0,
+        "cx": 230.67264763129805,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 62,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 231.82490752340058,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 17,
+        "lost": 0,
+        "cx": 231.82490752340058,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 63,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 231.15469971892105,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 18,
+        "lost": 0,
+        "cx": 231.15469971892105,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 64,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 231.6939938821173,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 19,
+        "lost": 0,
+        "cx": 231.6939938821173,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 65,
+    "expected": true,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 66,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 232.37160893585656,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 1,
+        "lost": 0,
+        "cx": 232.37160893585656,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "frame": 67,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 232.85566095684825,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 2,
+        "lost": 0,
+        "cx": 232.85566095684825,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "frame": 68,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 234.65473451000085,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 3,
+        "lost": 0,
+        "cx": 234.65473451000085,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 69,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 234.91242144610968,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 4,
+        "lost": 0,
+        "cx": 234.91242144610968,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 70,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 235.92999610380974,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 5,
+        "lost": 0,
+        "cx": 235.92999610380974,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 71,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 235.83930458476283,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 6,
+        "lost": 0,
+        "cx": 235.83930458476283,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 72,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 236.9176397815334,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 7,
+        "lost": 0,
+        "cx": 236.9176397815334,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 73,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 235.94387043037116,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 8,
+        "lost": 0,
+        "cx": 235.94387043037116,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 74,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 236.3755691912263,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 9,
+        "lost": 0,
+        "cx": 236.3755691912263,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 75,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 236.9330457744021,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 10,
+        "lost": 0,
+        "cx": 236.9330457744021,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 76,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 237.7675549510529,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 11,
+        "lost": 0,
+        "cx": 237.7675549510529,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 77,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 239.4791810868554,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 12,
+        "lost": 0,
+        "cx": 239.4791810868554,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 78,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 238.4497279086812,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 13,
+        "lost": 0,
+        "cx": 238.4497279086812,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 79,
+    "expected": true,
+    "detections": [
+      {
+        "cx": 239.4166353717656,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "hits": 14,
+        "lost": 0,
+        "cx": 239.4166353717656,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "frame": 80,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 81,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 82,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 83,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 84,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 85,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 86,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 87,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 88,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 89,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 90,
+    "expected": false,
+    "detections": [
+      {
+        "cx": 400.0,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 2,
+        "hits": 1,
+        "lost": 0,
+        "cx": 400.0,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "frame": 91,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 92,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 93,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 94,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 95,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 96,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 97,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 98,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 99,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 100,
+    "expected": false,
+    "detections": [
+      {
+        "cx": 400.0,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9
+      }
+    ],
+    "tracks": [
+      {
+        "id": 2,
+        "hits": 1,
+        "lost": 0,
+        "cx": 400.0,
+        "cy": 100.0,
+        "width": 40.0,
+        "height": 60.0,
+        "class": "person",
+        "score": 0.9,
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "frame": 101,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 102,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 103,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 104,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 105,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 106,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 107,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 108,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 109,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 110,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 111,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 112,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 113,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 114,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 115,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 116,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 117,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 118,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  },
+  {
+    "frame": 119,
+    "expected": false,
+    "detections": [],
+    "tracks": []
+  }
+]

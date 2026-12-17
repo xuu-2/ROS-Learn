@@ -9,7 +9,7 @@ log/
 .idea/
 .vscode/
 .DS_Store
- *.rviz~ 
+ *.rviz~
 
 # Local lab runtime and downloaded model weights
 .venv/
@@ -18,7 +18,14 @@ log/
 *.pt
 submission/evidence/navigation_frames/
 
-# Unfinished local camera calibration session
+submission/final/data/camera_sequence/
+submission/final/data/camera_sequence_failed_*/
+submission/final/data/camera_sequence_startup_failure/
+submission/final/evidence/live_*_raw.mp4
+submission/final/data/lab11_frame_*.jpg
+submission/final/data/lab11_camera_samples.json
+submission/final/data/lab11_manual_labels.json
+submission/final/evidence/lab11_contact_sheet.jpg
 submission/data/real_camera/
 submission/evidence/real_camera/
 submission/logs/real_camera_*.log

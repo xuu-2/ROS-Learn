@@ -1,0 +1,13 @@
+[INFO] [1797317679.144159153] [patrol_system]: {"stamp": 1451.8, "event": "perception_offline_patrol_only", "state": "IDLE", "waypoint": 0}
+[INFO] [1797317680.022034012] [patrol_system]: {"stamp": 1452.7, "event": "goal_sent", "state": "PATROL", "waypoint": 0, "target": [-2.0, 0.55, 0.0]}
+[INFO] [1797317681.345226903] [patrol_system]: {"stamp": 1454.0, "event": "stale_detection_rejected", "state": "PATROL", "waypoint": 0, "age": 10.0}
+[INFO] [1797317681.854451800] [patrol_system]: {"stamp": 1454.5, "event": "stale_detection_rejected", "state": "PATROL", "waypoint": 0, "age": 10.0}
+[INFO] [1797317682.354574588] [patrol_system]: {"stamp": 1455.0, "event": "stale_detection_rejected", "state": "PATROL", "waypoint": 0, "age": 10.0}
+[INFO] [1797317682.926057439] [patrol_system]: {"stamp": 1455.6, "event": "perception_restored", "state": "PATROL", "waypoint": 0}
+[INFO] [1797317684.430380802] [patrol_system]: {"stamp": 1457.1, "event": "cancel_for_anomaly", "state": "CANCELING", "waypoint": 0}
+[INFO] [1797317684.436999123] [patrol_system]: {"stamp": 1457.1, "event": "goal_result", "state": "CANCELING", "waypoint": 0, "status": 5, "elapsed": 4.399999999999864}
+[INFO] [1797317684.437639885] [patrol_system]: {"stamp": 1457.1, "event": "report_published", "state": "CANCELING", "waypoint": 0, "payload": {"stamp": 1457.1, "detection_stamp": 1457.0, "classes": ["blue_target"], "track_ids": [null], "robot_x": -1.7662356165541246, "robot_y": -0.3646667453205717, "robot_yaw": 2.0984575993113985, "waypoint_index": 0, "mode": "patrol_system"}}
+[INFO] [1797317684.438038132] [patrol_system]: {"stamp": 1457.1, "event": "reaction_started", "state": "REACT", "waypoint": 0}
+[INFO] [1797317687.434623832] [patrol_system]: {"stamp": 1460.1, "event": "reaction_finished", "state": "IDLE", "waypoint": 0}
+[INFO] [1797317687.435617976] [patrol_system]: {"stamp": 1460.1, "event": "goal_sent", "state": "PATROL", "waypoint": 0, "target": [-2.0, 0.55, 0.0]}
+[INFO] [1797317688.436362133] [patrol_system]: {"stamp": 1461.1, "event": "perception_offline_patrol_only", "state": "PATROL", "waypoint": 0}

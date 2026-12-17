@@ -1,0 +1,232 @@
+[
+  {
+    "check": "Eight completed recorded missions and 32 distinct reached goals",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_stable has three repeats",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_raw has three repeats",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_stable_1 has truthful terminal state",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_stable_1 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_stable_1 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_stable_2 has truthful terminal state",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_stable_2 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_stable_2 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_stable_2 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_stable_3 has truthful terminal state",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_stable_3 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_stable_3 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_raw_1 has truthful terminal state",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_raw_1 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_raw_1 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_raw_2 has truthful terminal state",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_raw_2 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_raw_2 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_raw_3 has truthful terminal state",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_raw_3 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_raw_3 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_raw_3 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_raw_3 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "bt_stable_1 has truthful terminal state",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "bt_stable_1 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "bt_stable_1 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_enhanced_1 has truthful terminal state",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_enhanced_1 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "fsm_enhanced_1 report has finite actual pose",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "Actual stale/class ROS guards",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "Two real custom world sensor validations",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "Included bag actually replays",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "Exact-stamp retest reproduces 20% -> 80%",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "All Python source parses",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "Final one-command real-target FSM completes",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "All final report local links resolve",
+    "passed": true,
+    "details": "[]"
+  },
+  {
+    "check": "Final actual video decodes and lasts 3-5 minutes",
+    "passed": true,
+    "details": "265.6 seconds"
+  },
+  {
+    "check": "M1_PROPOSAL.md present",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "TECHNICAL_REPORT.md present",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "DEFENSE_SCRIPT.md present",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "REFLECTION_DRAFT.md present",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "PEER_REVIEW.md present",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "FINAL_CHECKLIST.md present",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "check": "No GitHub upload candidate >95MiB",
+    "passed": true,
+    "details": "[]"
+  },
+  {
+    "check": "Full raw bags excluded from Git",
+    "passed": true,
+    "details": ""
+  }
+]

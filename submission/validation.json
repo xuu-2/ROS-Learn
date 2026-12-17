@@ -90,7 +90,7 @@
     "details": ""
   },
   {
-    "check": "Real calibration honestly pending",
+    "check": "Real camera: ROS parameters match the measured calibration",
     "passed": true,
     "details": ""
   }

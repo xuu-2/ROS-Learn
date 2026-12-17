@@ -258,5 +258,10 @@ n 模型的三个阈值在本图检出数相同，不能据此宣称降低阈值
 
 本报告保留真实未完成项：手动遥控/旧建图过程未伪造重录，导航 GIF 为过程片段而非全程。
 """
-(ROOT/'README.md').write_text(s)
+readme = ROOT/'README.md'
+marker = '## 实验 01–10' + chr(10)
+existing = readme.read_text()
+if marker in existing:
+    s = existing.split(marker,1)[0]+marker+s.split(chr(10),1)[1]
+readme.write_text(s)
 print(json.dumps({'localization':loc,'navigation':nav},indent=2))

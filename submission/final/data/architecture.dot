@@ -1,0 +1,13 @@
+digraph Architecture { rankdir=LR; node [shape=box];
+Camera [label="Gazebo camera /camera/image_raw"];
+Vision [label="color_perception / perception(YOLO)"];
+Tracks [label="mini_tracker
+/ tracks JSON (stamp, id, confirmed)"];
+Decision [label="PatrolFSM OR BTPatrol
+class + age guards"];
+Nav [label="Nav2 NavigateToPose action"];
+Report [label="/report JSON -> CSV"];
+Camera -> Vision [label="Image"];Vision -> Tracks [label="/detections"];
+Tracks -> Decision [label="/tracks"];Decision -> Nav [label="go / cancel / await result"];
+Decision -> Report;Nav -> Camera [label="robot motion"];
+}
