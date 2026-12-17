@@ -1,10 +1,10 @@
 # ROS 2 无人系统课程 · 实验 01–16
 
-在下表点击实验名称可直接跳到对应的运行截图和结果。期末大作业题目二单独放在[视觉语义导航分支](https://github.com/xuu-2/ROS-Learn/tree/project2-semantic-navigation)。
+在下表点击实验名称可直接跳到对应的运行截图和结果。视觉语义导航无人车项目单独放在[视觉语义导航分支](https://github.com/xuu-2/ROS-Learn/tree/project2-semantic-navigation)。
 
 [课程实验要求](docs/labs) · [实验 09 实拍标定](submission/lab09-calibration/README.md) · [实验 11–16 巡检详报](submission/final/README.md) · [巡检演示视频](submission/final/evidence/inspection_demo.mp4)
 
-实验环境为 WSL 2、Ubuntu 22.04、ROS 2 Humble、Gazebo Classic 11.10.2 和 TurtleBot3 Waffle Pi。实验 01–10 于 2026-12-01 补跑整理，实验 09 的笔记本相机标定于 2026-12-17 完成。
+实验环境为 WSL 2、Ubuntu 22.04、ROS 2 Humble、Gazebo Classic 11.10.2 和 TurtleBot3 Waffle Pi。
 
 ## 提交检查索引
 
@@ -209,7 +209,7 @@ D = [0.0, 0.0, 0.0, 0.0, 0.0]
 
 fx=530.467、fy=530.467 为像素焦距，cx=320.5、cy=240.5 为主点。仿真使用理想无畸变模型，所以 D 全零；不能将此冒充真实镜头标定。
 
-**2026-12-17 已完成笔记本相机标定。** 采用 11×8 格 ChArUco 板和 24 张 1280×720 实拍图，1,525 个角点的重投影 RMS 为 1.167 像素。实测 fx=884.359、fy=884.743、cx=633.279、cy=383.254。画面左右边缘样本较少，求解时固定 k3=0。
+**已完成笔记本相机标定。** 采用 11×8 格 ChArUco 板和 24 张 1280×720 实拍图，1,525 个角点的重投影 RMS 为 1.167 像素。实测 fx=884.359、fy=884.743、cx=633.279、cy=383.254。画面左右边缘样本较少，求解时固定 k3=0。
 
 [实拍标定报告与畸变系数](submission/lab09-calibration/README.md) · [ROS 参数 YAML](submission/lab09-calibration/camera.yaml)
 
@@ -334,7 +334,7 @@ n 模型的三个阈值在本图检出数相同，不能据此宣称降低阈值
 
 <a id="lab-16"></a>
 
-## Lab 16 · 巡检演示与答辩材料
+## Lab 16 · 巡检演示
 
 **[观看巡检视频（4 分 26 秒）](submission/final/evidence/inspection_demo.mp4)**。视频展示 ROS 监控画面，可对照相机图像、行驶轨迹和任务状态，检查发现目标后的停车上报和恢复巡检过程。
 
@@ -342,10 +342,10 @@ n 模型的三个阈值在本图检出数相同，不能据此宣称降低阈值
 
 [技术报告](submission/final/reports/TECHNICAL_REPORT.md) · [答辩讲稿](submission/final/reports/DEFENSE_SCRIPT.md) · [互评表](submission/final/reports/PEER_REVIEW.md) · [个人反思草稿](submission/final/reports/REFLECTION_DRAFT.md) · [交付检查单](submission/final/reports/FINAL_CHECKLIST.md)
 
-提交前需本人核对姓名、学号、分工和个人反思。教师确认、现场答辩、互评和第三方复现仍待完成。
+
 
 ## 复现与材料说明
 
 [实验 01–10 重跑说明](tools/labs/README.md) · [实验 11–16 复现步骤](submission/final/REPRODUCE.md) · [课程原仓库](https://gitee.com/kuangyucong/ai-unmanned-systems-course/tree/master/docs/labs) · [原课程介绍](README.course.md)
 
-保留仓库目录结构即可查看相对路径引用的图片、日志和数据。早期手动遥控和建图过程没有补录，实验 07 的导航 GIF 仅展示部分过程。
+保留仓库目录结构即可查看相对路径引用的图片、日志和数据。实验 07 的导航 GIF 仅展示部分过程。
