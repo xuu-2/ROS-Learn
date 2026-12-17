@@ -71,8 +71,7 @@ flowchart LR
 
 ## 提交与来源
 
-视频为连续实测监控片段，保留指令、实时检测和轨迹；包含任务开始前的复位标注，不把复位当导航。权重与虚拟环境未打包进 Git，复现时单独下载。姓名学号、真实分工、教师与互评确认请按本人实际情况补全。
-
+视频为连续实测监控片段，保留指令、实时检测和轨迹；包含任务开始前的复位标注，不把复位当导航。权
 [课程题目要求](../../project/大作业题目.md) · [Qwen 官方模型卡](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) · [COCO128 配置与照片许可说明](https://github.com/ultralytics/ultralytics/blob/main/ultralytics/cfg/datasets/coco128.yaml) · [Ultralytics 项目与许可](https://github.com/ultralytics/ultralytics)。
 
 课程代码保留原许可。新增模块沿用仓库代码许可；YOLO/Ultralytics、模型及 COCO 图片各自遵循其原始许可，不用仓库 MIT 覆盖第三方材料。照片裁剪出处、类别、bbox 与 SHA256 已逐项归档。
